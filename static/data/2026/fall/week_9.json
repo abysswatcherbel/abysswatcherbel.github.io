@@ -1983,6 +1983,36 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1782/158664l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1782/158664.jpg"
+    },
+    "title": "Kizu darake Seijo yori Houfuku wo Komete Season 2",
+    "title_english": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
+    "num_episodes": 0,
+    "score": 6.6,
+    "streams": {
+      "name": "youtube",
+      "service": "YouTube",
+      "url": "https://www.youtube.com/playlist?list=PLcnM8O8NMtiU",
+      "logo": null
+    },
+    "episode": "9",
+    "karma": 8,
+    "comments": 3,
+    "week_id": 9,
+    "studio": [
+      "Imagica Infos",
+      "Imageworks Studio"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1y67k21/with_vengeance_sincerely_your_broken_saintess/",
+    "mal_id": 64180,
+    "current_rank": 70,
+    "karma_change": -5,
+    "rank_change": -1,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://myanimelist.net/images/anime/1705/155680l.jpg",
       "medium": "https://myanimelist.net/images/anime/1705/155680.jpg"
     },
@@ -2001,9 +2031,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1y1bizz/onegai_aipri_episode_33_discussion/",
     "mal_id": 63352,
-    "current_rank": 70,
+    "current_rank": 71,
     "karma_change": 5,
-    "rank_change": 5,
+    "rank_change": 4,
     "season": "fall"
   },
   {
@@ -2030,9 +2060,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1y5b4at/the_prince_of_tennis_ii_u17_world_cup_final/",
     "mal_id": 62534,
-    "current_rank": 71,
+    "current_rank": 72,
     "karma_change": -3,
-    "rank_change": -1,
+    "rank_change": -2,
     "season": "fall"
   },
   {
@@ -2059,9 +2089,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1y4eqrw/battle_spirits_re_zekkai_no_ku_episode_8/",
     "mal_id": 63818,
-    "current_rank": 72,
+    "current_rank": 73,
     "karma_change": 2,
-    "rank_change": 1,
+    "rank_change": 0,
     "season": "fall"
   },
   {
@@ -2088,9 +2118,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1y2wkvi/beyblade_x_episode_141_discussion/",
     "mal_id": 56566,
-    "current_rank": 73,
+    "current_rank": 74,
     "karma_change": 0,
-    "rank_change": -1,
+    "rank_change": -2,
     "season": "fall"
   },
   {
@@ -2117,9 +2147,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1y2vh09/little_sharks_day_out_season_2_odekake_kozame/",
     "mal_id": 63125,
-    "current_rank": 73,
+    "current_rank": 74,
     "karma_change": -2,
-    "rank_change": -2,
+    "rank_change": -3,
     "season": "fall"
   },
   {
@@ -2154,9 +2184,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1y1l8tg/rilakkuma_episode_33_discussion/",
     "mal_id": 60153,
-    "current_rank": 75,
+    "current_rank": 76,
     "karma_change": 0,
-    "rank_change": -1,
+    "rank_change": -2,
     "season": "fall"
   }
 ]
