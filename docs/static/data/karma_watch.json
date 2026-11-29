@@ -1519134,7 +1519134,7 @@
         "title_english": "A Certain Dark Item",
         "episode": "8",
         "created_at": "2026-11-27 16:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1519319,6 +1519319,10 @@
             {
                 "hour": 45.0,
                 "karma": 287
+            },
+            {
+                "hour": 46.0,
+                "karma": 288
             }
         ],
         "images": {
@@ -1519336,7 +1519340,7 @@
         "title_english": "The Apothecary Diaries Season 3",
         "episode": "9",
         "created_at": "2026-11-27 16:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1519520,7 +1519524,7 @@
             },
             {
                 "hour": 46.0,
-                "karma": 1539
+                "karma": 1540
             }
         ],
         "images": {
@@ -1519538,7 +1519542,7 @@
         "title_english": "Firefly Wedding",
         "episode": "8",
         "created_at": "2026-11-27 16:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1519722,7 +1519726,7 @@
             },
             {
                 "hour": 46.0,
-                "karma": 248
+                "karma": 249
             }
         ],
         "images": {
@@ -1519740,7 +1519744,7 @@
         "title_english": "Sorry About My Little Brothers",
         "episode": "21",
         "created_at": "2026-11-27 17:00:03",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1519921,6 +1519925,10 @@
             {
                 "hour": 44.0,
                 "karma": 66
+            },
+            {
+                "hour": 45.0,
+                "karma": 65
             }
         ],
         "images": {
@@ -1519938,7 +1519946,7 @@
         "title_english": "Tougen Anki: Nikko Kegon Falls Arc",
         "episode": "9",
         "created_at": "2026-11-27 17:00:03",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1520118,7 +1520126,7 @@
             },
             {
                 "hour": 45.0,
-                "karma": 46
+                "karma": 48
             }
         ],
         "images": {
@@ -1520136,7 +1520144,7 @@
         "title_english": "Tokyo Revengers: War of the Three Titan Arc",
         "episode": "9",
         "created_at": "2026-11-27 18:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1520312,7 +1520320,7 @@
             },
             {
                 "hour": 44.0,
-                "karma": 38
+                "karma": 39
             }
         ],
         "images": {
@@ -1520330,7 +1520338,7 @@
         "title_english": "",
         "episode": "34",
         "created_at": "2026-11-27 22:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1520491,6 +1520499,10 @@
             {
                 "hour": 39.0,
                 "karma": 4
+            },
+            {
+                "hour": 40.0,
+                "karma": 3
             }
         ],
         "images": {
@@ -1520508,7 +1520520,7 @@
         "title_english": "",
         "episode": "10",
         "created_at": "2026-11-28 00:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1520660,7 +1520672,7 @@
             },
             {
                 "hour": 38.0,
-                "karma": 3
+                "karma": 1
             }
         ],
         "images": {
@@ -1520678,7 +1520690,7 @@
         "title_english": "",
         "episode": "9",
         "created_at": "2026-11-28 02:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1520822,7 +1520834,7 @@
             },
             {
                 "hour": 36.0,
-                "karma": 11
+                "karma": 10
             }
         ],
         "images": {
@@ -1520840,7 +1520852,7 @@
         "title_english": "Rilakkuma",
         "episode": "34",
         "created_at": "2026-11-28 03:00:03",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1520998,7 +1521010,7 @@
         "title_english": "Pok\u00e9mon Horizons: The Series",
         "episode": "159",
         "created_at": "2026-11-28 04:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1521134,7 +1521146,7 @@
             },
             {
                 "hour": 34.0,
-                "karma": 20
+                "karma": 23
             }
         ],
         "images": {
@@ -1521152,7 +1521164,7 @@
         "title_english": "The Vermilion Mask",
         "episode": "8",
         "created_at": "2026-11-28 10:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1521265,6 +1521277,10 @@
             {
                 "hour": 27.0,
                 "karma": 39
+            },
+            {
+                "hour": 28.0,
+                "karma": 35
             }
         ],
         "images": {
@@ -1521282,7 +1521298,7 @@
         "title_english": "A Wild Last Boss Appeared! Season 2",
         "episode": "10",
         "created_at": "2026-11-28 14:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1521379,6 +1521395,10 @@
             {
                 "hour": 23.0,
                 "karma": 427
+            },
+            {
+                "hour": 24.0,
+                "karma": 428
             }
         ],
         "images": {
@@ -1521396,7 +1521416,7 @@
         "title_english": "A Tale of the Secret Saint",
         "episode": "10",
         "created_at": "2026-11-28 14:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1521492,7 +1521512,7 @@
             },
             {
                 "hour": 24.0,
-                "karma": 173
+                "karma": 179
             }
         ],
         "images": {
@@ -1521510,7 +1521530,7 @@
         "title_english": "Romelia War Chronicle",
         "episode": "9",
         "created_at": "2026-11-28 14:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1521606,7 +1521626,7 @@
             },
             {
                 "hour": 24.0,
-                "karma": 686
+                "karma": 685
             }
         ],
         "images": {
@@ -1521624,7 +1521644,7 @@
         "title_english": "Black Clover Season 2",
         "episode": "9",
         "created_at": "2026-11-28 16:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1521712,7 +1521732,7 @@
             },
             {
                 "hour": 22.0,
-                "karma": 368
+                "karma": 363
             }
         ],
         "images": {
@@ -1521730,7 +1521750,7 @@
         "title_english": "The Seven Knights of the Marronnier Kingdom",
         "episode": "9",
         "created_at": "2026-11-28 16:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1521818,7 +1521838,7 @@
             },
             {
                 "hour": 22.0,
-                "karma": 66
+                "karma": 69
             }
         ],
         "images": {
@@ -1521836,7 +1521856,7 @@
         "title_english": "#I'm Looking For a Zombie",
         "episode": "8",
         "created_at": "2026-11-28 16:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1521924,7 +1521944,7 @@
             },
             {
                 "hour": 22.0,
-                "karma": 128
+                "karma": 127
             }
         ],
         "images": {
@@ -1521942,7 +1521962,7 @@
         "title_english": "Magical\u2605Explorer",
         "episode": "10",
         "created_at": "2026-11-28 17:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1522027,6 +1522047,10 @@
             {
                 "hour": 20.0,
                 "karma": 196
+            },
+            {
+                "hour": 21.0,
+                "karma": 200
             }
         ],
         "images": {
@@ -1522044,7 +1522068,7 @@
         "title_english": "Vertex Force",
         "episode": "9",
         "created_at": "2026-11-28 17:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1522128,7 +1522152,7 @@
             },
             {
                 "hour": 21.0,
-                "karma": 32
+                "karma": 33
             }
         ],
         "images": {
@@ -1522146,7 +1522170,7 @@
         "title_english": "Horror Collector",
         "episode": "8",
         "created_at": "2026-11-28 18:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1522226,7 +1522250,7 @@
             },
             {
                 "hour": 20.0,
-                "karma": 16
+                "karma": 15
             }
         ],
         "images": {
@@ -1522244,7 +1522268,7 @@
         "title_english": "Ranma \u00bd (2024) Season 3",
         "episode": "9",
         "created_at": "2026-11-28 18:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1522324,7 +1522348,7 @@
             },
             {
                 "hour": 20.0,
-                "karma": 282
+                "karma": 280
             }
         ],
         "images": {
@@ -1522342,7 +1522366,7 @@
         "title_english": "Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest!",
         "episode": "9",
         "created_at": "2026-11-28 19:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1522418,7 +1522442,7 @@
             },
             {
                 "hour": 19.0,
-                "karma": 144
+                "karma": 143
             }
         ],
         "images": {
@@ -1522436,7 +1522460,7 @@
         "title_english": "",
         "episode": "94",
         "created_at": "2026-11-28 23:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1522514,7 +1522538,7 @@
         "title_english": "",
         "episode": "43",
         "created_at": "2026-11-29 02:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1522562,7 +1522586,11 @@
             },
             {
                 "hour": 11.0,
-                "karma": 18
+                "karma": 20
+            },
+            {
+                "hour": 12.0,
+                "karma": 20
             }
         ],
         "images": {
@@ -1522580,7 +1522608,7 @@
         "title_english": "Mission: Yozakura Family Season 2 Part 2",
         "episode": "20",
         "created_at": "2026-11-29 09:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1522601,6 +1522629,10 @@
             {
                 "hour": 4.0,
                 "karma": 26
+            },
+            {
+                "hour": 5.0,
+                "karma": 31
             }
         ],
         "images": {
@@ -1522618,7 +1522650,7 @@
         "title_english": "Blue Box Season 2",
         "episode": "8",
         "created_at": "2026-11-29 09:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1522638,7 +1522670,7 @@
             },
             {
                 "hour": 5.0,
-                "karma": 164
+                "karma": 179
             }
         ],
         "images": {
@@ -1522656,7 +1522688,7 @@
         "title_english": "Ace of Diamond Act II Season 2 Part 2",
         "episode": "21",
         "created_at": "2026-11-29 10:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1522690,7 +1522722,7 @@
         "title_english": "Aoashi Season 2",
         "episode": "9",
         "created_at": "2026-11-29 10:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1522706,7 +1522738,7 @@
             },
             {
                 "hour": 4.0,
-                "karma": 59
+                "karma": 63
             }
         ],
         "images": {
@@ -1522724,7 +1522756,7 @@
         "title_english": "",
         "episode": "10",
         "created_at": "2026-11-29 11:00:02",
-        "updated_at": "2026-11-29 13:00:03",
+        "updated_at": "2026-11-29 13:29:09",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1522736,6 +1522768,10 @@
             },
             {
                 "hour": 2.0,
+                "karma": 10
+            },
+            {
+                "hour": 3.0,
                 "karma": 9
             }
         ],
