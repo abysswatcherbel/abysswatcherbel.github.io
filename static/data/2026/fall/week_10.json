@@ -274,5 +274,34 @@
     "karma_change": -4,
     "rank_change": 61,
     "season": "fall"
+  },
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1800/159261l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1800/159261.jpg"
+    },
+    "title": "Ghost Meets Gal!",
+    "title_english": "",
+    "num_episodes": 0,
+    "score": 5.97,
+    "streams": {
+      "name": "youtube",
+      "service": "YouTube",
+      "url": "https://www.youtube.com/playlist?list=PLMeyOW8qY3fA",
+      "logo": null
+    },
+    "episode": "10",
+    "karma": 1,
+    "comments": 2,
+    "week_id": 10,
+    "studio": [
+      "AtoriE"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1y76mve/ghost_meets_gal_episode_10_discussion/",
+    "mal_id": 64718,
+    "current_rank": 11,
+    "karma_change": 0,
+    "rank_change": "returning",
+    "season": "fall"
   }
 ]
