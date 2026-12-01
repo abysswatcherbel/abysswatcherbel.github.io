@@ -1528164,7 +1528164,7 @@
         "title_english": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
         "episode": "9",
         "created_at": "2026-11-30 13:00:03",
-        "updated_at": "2026-12-01 16:00:03",
+        "updated_at": "2026-12-01 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1528277,6 +1528277,10 @@
             {
                 "hour": 27.0,
                 "karma": 435
+            },
+            {
+                "hour": 28.0,
+                "karma": 436
             }
         ],
         "images": {
@@ -1528294,7 +1528298,7 @@
         "title_english": "So What's Wrong with Getting Reborn as a Goblin?",
         "episode": "9",
         "created_at": "2026-11-30 14:00:02",
-        "updated_at": "2026-12-01 16:00:03",
+        "updated_at": "2026-12-01 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1528403,6 +1528407,10 @@
             {
                 "hour": 27.0,
                 "karma": 135
+            },
+            {
+                "hour": 28.0,
+                "karma": 137
             }
         ],
         "images": {
@@ -1528420,7 +1528428,7 @@
         "title_english": "",
         "episode": "9",
         "created_at": "2026-11-30 19:00:02",
-        "updated_at": "2026-12-01 16:00:03",
+        "updated_at": "2026-12-01 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1528509,6 +1528517,10 @@
             {
                 "hour": 21.0,
                 "karma": 83
+            },
+            {
+                "hour": 22.0,
+                "karma": 85
             }
         ],
         "images": {
@@ -1528526,7 +1528538,7 @@
         "title_english": "Magical Sisters Lulutto Lilly Part 2",
         "episode": "21",
         "created_at": "2026-12-01 05:00:02",
-        "updated_at": "2026-12-01 16:00:03",
+        "updated_at": "2026-12-01 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1528575,6 +1528587,10 @@
             {
                 "hour": 12.0,
                 "karma": 12
+            },
+            {
+                "hour": 13.0,
+                "karma": 13
             }
         ],
         "images": {
@@ -1528592,7 +1528608,7 @@
         "title_english": "Nia Liston: The Merciless Maiden",
         "episode": "9",
         "created_at": "2026-12-01 13:00:02",
-        "updated_at": "2026-12-01 16:00:03",
+        "updated_at": "2026-12-01 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1528609,6 +1528625,10 @@
             {
                 "hour": 3.0,
                 "karma": 140
+            },
+            {
+                "hour": 4.0,
+                "karma": 173
             }
         ],
         "images": {
@@ -1528626,7 +1528646,7 @@
         "title_english": "The Cold Sato-san is Only Sweet to Me",
         "episode": "9",
         "created_at": "2026-12-01 14:00:02",
-        "updated_at": "2026-12-01 16:00:03",
+        "updated_at": "2026-12-01 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1528639,6 +1528659,10 @@
             {
                 "hour": 2.0,
                 "karma": 35
+            },
+            {
+                "hour": 3.0,
+                "karma": 37
             }
         ],
         "images": {
@@ -1528656,7 +1528680,7 @@
         "title_english": "Suikoden: The Anime",
         "episode": "9",
         "created_at": "2026-12-01 15:00:02",
-        "updated_at": "2026-12-01 16:00:03",
+        "updated_at": "2026-12-01 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1528665,6 +1528689,10 @@
             {
                 "hour": 1.0,
                 "karma": 9
+            },
+            {
+                "hour": 2.0,
+                "karma": 13
             }
         ],
         "images": {
@@ -1528682,7 +1528710,7 @@
         "title_english": "Super Psychic Policeman Chojo",
         "episode": "9",
         "created_at": "2026-12-01 15:00:02",
-        "updated_at": "2026-12-01 16:00:03",
+        "updated_at": "2026-12-01 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1528691,6 +1528719,10 @@
             {
                 "hour": 1.0,
                 "karma": 15
+            },
+            {
+                "hour": 2.0,
+                "karma": 25
             }
         ],
         "images": {
@@ -1528708,7 +1528740,7 @@
         "title_english": "",
         "episode": "9",
         "created_at": "2026-12-01 15:00:02",
-        "updated_at": "2026-12-01 16:00:03",
+        "updated_at": "2026-12-01 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1528717,11 +1528749,59 @@
             {
                 "hour": 1.0,
                 "karma": 1
+            },
+            {
+                "hour": 2.0,
+                "karma": 0
             }
         ],
         "images": {
             "large": "https://cdn.myanimelist.net/images/anime/1135/159762l.jpg",
             "medium": "https://cdn.myanimelist.net/images/anime/1135/159762.jpg"
+        }
+    },
+    {
+        "mal_id": 63431,
+        "reddit_id": "1ya855o",
+        "week_id": 10,
+        "season": "fall",
+        "year": 2026,
+        "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+        "title_english": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+        "episode": "9",
+        "created_at": "2026-12-01 17:00:02",
+        "updated_at": "2026-12-01 17:00:02",
+        "hourly_karma": [
+            {
+                "hour": 0.0,
+                "karma": 30
+            }
+        ],
+        "images": {
+            "large": "https://cdn.myanimelist.net/images/anime/1963/160339l.jpg",
+            "medium": "https://cdn.myanimelist.net/images/anime/1963/160339.jpg"
+        }
+    },
+    {
+        "mal_id": 62484,
+        "reddit_id": "1ya7uut",
+        "week_id": 10,
+        "season": "fall",
+        "year": 2026,
+        "title": "Chitose Is in the Ramune Bottle Part 2",
+        "title_english": "Chitose Is in the Ramune Bottle Part 2",
+        "episode": "21",
+        "created_at": "2026-12-01 17:00:02",
+        "updated_at": "2026-12-01 17:00:02",
+        "hourly_karma": [
+            {
+                "hour": 0.0,
+                "karma": 6
+            }
+        ],
+        "images": {
+            "large": "https://cdn.myanimelist.net/images/anime/1903/159669l.jpg",
+            "medium": "https://cdn.myanimelist.net/images/anime/1903/159669.jpg"
         }
     }
 ]
