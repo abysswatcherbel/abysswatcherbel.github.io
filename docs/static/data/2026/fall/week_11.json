@@ -7,7 +7,7 @@
     "title": "Steel Ball Run: JoJo no Kimyou na Bouken",
     "title_english": "Steel Ball Run: JoJo's Bizarre Adventure",
     "num_episodes": 0,
-    "score": 9.03,
+    "score": 9.01,
     "streams": {
       "name": "netflix",
       "service": "Netflix",
@@ -30,13 +30,37 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1551/158889l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1551/158889.jpg"
+    },
+    "title": "Demons' Crest",
+    "title_english": "Devils' Crest",
+    "num_episodes": 0,
+    "score": 6.25,
+    "streams": null,
+    "episode": "6",
+    "karma": 43,
+    "comments": 29,
+    "week_id": 11,
+    "studio": [
+      "Production I.G"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1ycmik0/devils_crest_demons_crest_episode_6_discussion/",
+    "mal_id": 63045,
+    "current_rank": 2,
+    "karma_change": -10,
+    "rank_change": 43,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1360/160091l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1360/160091.jpg"
     },
     "title": "Aoki Denshou Welsh & Shedar",
     "title_english": "Welsh & Shedar",
     "num_episodes": 0,
-    "score": 6.27,
+    "score": 6.28,
     "streams": null,
     "episode": "6",
     "karma": 17,
@@ -47,9 +71,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ycbc7x/welsh_shedar_aoki_denshou_welsh_shedar_episode_6/",
     "mal_id": 65009,
-    "current_rank": 2,
+    "current_rank": 3,
     "karma_change": 6,
-    "rank_change": 64,
+    "rank_change": 63,
     "season": "fall"
   }
 ]
