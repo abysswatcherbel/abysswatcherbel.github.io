@@ -249,5 +249,34 @@
     "karma_change": 6,
     "rank_change": 57,
     "season": "fall"
+  },
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1394/145458l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1394/145458.jpg"
+    },
+    "num_episodes": 0,
+    "score": 6.83,
+    "streams": {
+      "name": "netflix",
+      "service": "Netflix",
+      "url": "https://www.netflix.com/title/81924739",
+      "logo": null
+    },
+    "title": "Beyblade X",
+    "title_english": "",
+    "episode": "142",
+    "karma": 12,
+    "comments": 4,
+    "week_id": 11,
+    "studio": [
+      "OLM"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yczt81/beyblade_x_episode_142_discussion/",
+    "mal_id": 56566,
+    "current_rank": 10,
+    "karma_change": 0,
+    "rank_change": "returning",
+    "season": "fall"
   }
 ]
