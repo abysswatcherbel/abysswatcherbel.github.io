@@ -281,6 +281,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1827/160110l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1827/160110.jpg"
+    },
+    "title": "Keroro Gunsou\u2606",
+    "title_english": "",
+    "num_episodes": 0,
+    "score": 6.54,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00383995/",
+      "logo": null
+    },
+    "episode": "10",
+    "karma": 7,
+    "comments": 4,
+    "week_id": 11,
+    "studio": [
+      "Bandai Namco Pictures"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yd4ols/sgt_frog_keroro_gunsou_episode_10_discussion/",
+    "mal_id": 63157,
+    "current_rank": 11,
+    "karma_change": -4,
+    "rank_change": 54,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1800/159261l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1800/159261.jpg"
     },
@@ -303,9 +332,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yd22kd/ghost_meets_gal_episode_11_discussion/",
     "mal_id": 64718,
-    "current_rank": 11,
+    "current_rank": 12,
     "karma_change": 0,
-    "rank_change": 60,
+    "rank_change": 59,
     "season": "fall"
   }
 ]
