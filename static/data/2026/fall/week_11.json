@@ -310,6 +310,43 @@
   },
   {
     "images": {
+      "large": "https://myanimelist.net/images/anime/1956/155696l.jpg",
+      "medium": "https://myanimelist.net/images/anime/1956/155696.jpg"
+    },
+    "title": "Rilakkuma",
+    "title_english": "Rilakkuma",
+    "num_episodes": 0,
+    "score": 6.59,
+    "streams": [
+      {
+        "name": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/"
+      },
+      {
+        "name": "Aniplus TV",
+        "url": "http://www.aniplustv.com/"
+      },
+      {
+        "name": "Muse Asia",
+        "url": "https://www.youtube.com/channel/UCGbshtvS9t-8CW11W7TooQg"
+      }
+    ],
+    "episode": "35",
+    "karma": 4,
+    "comments": 1,
+    "week_id": 11,
+    "studio": [
+      "Production I.G"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yd5uvw/rilakkuma_episode_35_discussion/",
+    "mal_id": 60153,
+    "current_rank": 12,
+    "karma_change": 3,
+    "rank_change": 60,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1800/159261l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1800/159261.jpg"
     },
@@ -332,9 +369,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yd22kd/ghost_meets_gal_episode_11_discussion/",
     "mal_id": 64718,
-    "current_rank": 12,
+    "current_rank": 13,
     "karma_change": 0,
-    "rank_change": 59,
+    "rank_change": 58,
     "season": "fall"
   }
 ]
