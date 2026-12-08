@@ -721,6 +721,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1905/159716l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1905/159716.jpg"
+    },
+    "title": "Umayuru: Full Gate!",
+    "title_english": "",
+    "num_episodes": 26,
+    "score": 7.05,
+    "streams": {
+      "name": "youtube",
+      "service": "YouTube",
+      "url": "https://www.youtube.com/playlist?list=PLNoVytAHV6zA",
+      "logo": null
+    },
+    "episode": "11",
+    "karma": 26,
+    "comments": 6,
+    "week_id": 11,
+    "studio": [
+      "AtoriE"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1ye8ioz/umayuru_full_gate_episode_11_discussion/",
+    "mal_id": 64867,
+    "current_rank": 26,
+    "karma_change": 8,
+    "rank_change": 36,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1706/154944l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1706/154944.jpg"
     },
@@ -743,9 +772,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ydxssn/star_detective_precure_meitantei_precure_episode/",
     "mal_id": 63042,
-    "current_rank": 26,
+    "current_rank": 27,
     "karma_change": -2,
-    "rank_change": 30,
+    "rank_change": 29,
     "season": "fall"
   },
   {
@@ -772,9 +801,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ydmyd1/horror_collector_kyoufu_collector_episode_9/",
     "mal_id": 63053,
-    "current_rank": 27,
+    "current_rank": 28,
     "karma_change": 0,
-    "rank_change": 34,
+    "rank_change": 33,
     "season": "fall"
   },
   {
@@ -796,9 +825,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ycbc7x/welsh_shedar_aoki_denshou_welsh_shedar_episode_6/",
     "mal_id": 65009,
-    "current_rank": 28,
+    "current_rank": 29,
     "karma_change": 6,
-    "rank_change": 38,
+    "rank_change": 37,
     "season": "fall"
   },
   {
@@ -825,7 +854,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yczt81/beyblade_x_episode_142_discussion/",
     "mal_id": 56566,
-    "current_rank": 29,
+    "current_rank": 30,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "fall"
@@ -854,9 +883,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yd4ols/sgt_frog_keroro_gunsou_episode_10_discussion/",
     "mal_id": 63157,
-    "current_rank": 30,
+    "current_rank": 31,
     "karma_change": -4,
-    "rank_change": 35,
+    "rank_change": 34,
     "season": "fall"
   },
   {
@@ -891,9 +920,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yd5uvw/rilakkuma_episode_35_discussion/",
     "mal_id": 60153,
-    "current_rank": 31,
+    "current_rank": 32,
     "karma_change": 3,
-    "rank_change": 41,
+    "rank_change": 40,
     "season": "fall"
   },
   {
@@ -920,9 +949,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yd22kd/ghost_meets_gal_episode_11_discussion/",
     "mal_id": 64718,
-    "current_rank": 32,
+    "current_rank": 33,
     "karma_change": 0,
-    "rank_change": 39,
+    "rank_change": 38,
     "season": "fall"
   }
 ]
