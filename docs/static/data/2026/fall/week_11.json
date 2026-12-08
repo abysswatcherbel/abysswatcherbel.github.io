@@ -605,6 +605,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1706/154944l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1706/154944.jpg"
+    },
+    "title": "Meitantei Precure!",
+    "title_english": "",
+    "num_episodes": 0,
+    "score": 7.67,
+    "streams": [
+      {
+        "name": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00369409/star-detective-precure"
+      }
+    ],
+    "episode": "44",
+    "karma": 23,
+    "comments": 9,
+    "week_id": 11,
+    "studio": [
+      "Toei Animation"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1ydxssn/star_detective_precure_meitantei_precure_episode/",
+    "mal_id": 63042,
+    "current_rank": 22,
+    "karma_change": -2,
+    "rank_change": 34,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1751/160122l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1751/160122.jpg"
     },
@@ -627,9 +656,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ydmyd1/horror_collector_kyoufu_collector_episode_9/",
     "mal_id": 63053,
-    "current_rank": 22,
+    "current_rank": 23,
     "karma_change": 0,
-    "rank_change": 39,
+    "rank_change": 38,
     "season": "fall"
   },
   {
@@ -651,9 +680,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ycbc7x/welsh_shedar_aoki_denshou_welsh_shedar_episode_6/",
     "mal_id": 65009,
-    "current_rank": 23,
+    "current_rank": 24,
     "karma_change": 6,
-    "rank_change": 43,
+    "rank_change": 42,
     "season": "fall"
   },
   {
@@ -680,7 +709,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yczt81/beyblade_x_episode_142_discussion/",
     "mal_id": 56566,
-    "current_rank": 24,
+    "current_rank": 25,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "fall"
@@ -709,9 +738,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yd4ols/sgt_frog_keroro_gunsou_episode_10_discussion/",
     "mal_id": 63157,
-    "current_rank": 25,
+    "current_rank": 26,
     "karma_change": -4,
-    "rank_change": 40,
+    "rank_change": 39,
     "season": "fall"
   },
   {
@@ -746,9 +775,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yd5uvw/rilakkuma_episode_35_discussion/",
     "mal_id": 60153,
-    "current_rank": 26,
+    "current_rank": 27,
     "karma_change": 3,
-    "rank_change": 46,
+    "rank_change": 45,
     "season": "fall"
   },
   {
@@ -775,9 +804,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yd22kd/ghost_meets_gal_episode_11_discussion/",
     "mal_id": 64718,
-    "current_rank": 27,
+    "current_rank": 28,
     "karma_change": 0,
-    "rank_change": 44,
+    "rank_change": 43,
     "season": "fall"
   }
 ]
