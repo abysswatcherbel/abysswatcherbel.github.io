@@ -117,6 +117,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1321/159720l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1321/159720.jpg"
+    },
+    "title": "Tokyo Revengers: Santen Sensou-hen",
+    "title_english": "Tokyo Revengers: War of the Three Titan Arc",
+    "num_episodes": 0,
+    "score": 7.83,
+    "streams": {
+      "name": "hulu",
+      "service": "Hulu",
+      "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4",
+      "logo": null
+    },
+    "episode": "11",
+    "karma": 45,
+    "comments": 47,
+    "week_id": 12,
+    "studio": [
+      "LIDENFILMS"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yigknn/tokyo_revengers_war_of_the_three_titans_arc_tokyo/",
+    "mal_id": 59088,
+    "current_rank": 5,
+    "karma_change": -21,
+    "rank_change": 39,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1551/158889l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1551/158889.jpg"
     },
@@ -134,9 +163,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yi9uv0/devils_crest_demons_crest_episode_7_discussion/",
     "mal_id": 63045,
-    "current_rank": 5,
+    "current_rank": 6,
     "karma_change": -5,
-    "rank_change": 45,
+    "rank_change": 44,
     "season": "fall"
   },
   {
@@ -158,9 +187,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yic79t/welsh_shedar_aoki_denshou_welsh_shedar_episode_7/",
     "mal_id": 65009,
-    "current_rank": 6,
+    "current_rank": 7,
     "karma_change": -5,
-    "rank_change": 59,
+    "rank_change": 58,
     "season": "fall"
   }
 ]
