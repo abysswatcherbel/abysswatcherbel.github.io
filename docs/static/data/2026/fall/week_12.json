@@ -1,6 +1,64 @@
 [
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1028/160277l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1028/160277.jpg"
+    },
+    "title": "Kusuriya no Hitorigoto 3rd Season",
+    "title_english": "The Apothecary Diaries Season 3",
+    "num_episodes": 0,
+    "score": 8.58,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries",
+      "logo": null
+    },
+    "episode": "11",
+    "karma": 1553,
+    "comments": 500,
+    "week_id": 12,
+    "studio": [
+      "OLM"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yidmh0/the_apothecary_diaries_season_3_kusuriya_no/",
+    "mal_id": 61987,
+    "current_rank": 1,
+    "karma_change": 41,
+    "rank_change": 0,
+    "season": "fall"
+  },
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1172/159893l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1172/159893.jpg"
+    },
+    "title": "Hotaru no Yomeiri",
+    "title_english": "Firefly Wedding",
+    "num_episodes": 0,
+    "score": 7.73,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00383999",
+      "logo": null
+    },
+    "episode": "10",
+    "karma": 224,
+    "comments": 81,
+    "week_id": 12,
+    "studio": [
+      "David Production"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yidme4/firefly_wedding_hotaru_no_yomeiri_episode_10/",
+    "mal_id": 63293,
+    "current_rank": 2,
+    "karma_change": 7,
+    "rank_change": 22,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1551/158889l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1551/158889.jpg"
     },
@@ -18,9 +76,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yi9uv0/devils_crest_demons_crest_episode_7_discussion/",
     "mal_id": 63045,
-    "current_rank": 1,
+    "current_rank": 3,
     "karma_change": -5,
-    "rank_change": 49,
+    "rank_change": 47,
     "season": "fall"
   },
   {
@@ -42,9 +100,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yic79t/welsh_shedar_aoki_denshou_welsh_shedar_episode_7/",
     "mal_id": 65009,
-    "current_rank": 2,
+    "current_rank": 4,
     "karma_change": -5,
-    "rank_change": 63,
+    "rank_change": 61,
     "season": "fall"
   }
 ]
