@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1551/158889l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1551/158889.jpg"
+    },
+    "title": "Demons' Crest",
+    "title_english": "Devils' Crest",
+    "num_episodes": 0,
+    "score": 6.25,
+    "streams": null,
+    "episode": "7",
+    "karma": 38,
+    "comments": 24,
+    "week_id": 12,
+    "studio": [
+      "Production I.G"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yi9uv0/devils_crest_demons_crest_episode_7_discussion/",
+    "mal_id": 63045,
+    "current_rank": 1,
+    "karma_change": -5,
+    "rank_change": 47,
+    "season": "fall"
+  }
+]
