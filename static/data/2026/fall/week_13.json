@@ -1,6 +1,64 @@
 [
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1208/160008l.webp",
+      "medium": "https://cdn.myanimelist.net/images/anime/1208/160008.webp"
+    },
+    "title": "Romelia Senki",
+    "title_english": "Romelia War Chronicle",
+    "num_episodes": 0,
+    "score": 7.49,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00384007/romelia-war-chronicle",
+      "logo": null
+    },
+    "episode": "12",
+    "karma": 653,
+    "comments": 382,
+    "week_id": 13,
+    "studio": [
+      "Atra"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yon87p/romelia_war_chronicle_romelia_senki_episode_12/",
+    "mal_id": 59787,
+    "current_rank": 1,
+    "karma_change": 89,
+    "rank_change": 7,
+    "season": "fall"
+  },
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1454/156338l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1454/156338.jpg"
+    },
+    "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+    "title_english": "A Tale of the Secret Saint",
+    "num_episodes": 0,
+    "score": 7.06,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00371633",
+      "logo": null
+    },
+    "episode": "13",
+    "karma": 225,
+    "comments": 121,
+    "week_id": 13,
+    "studio": [
+      "Felix Film"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yon89d/a_tale_of_the_secret_saint_tensei_shita_daiseijo/",
+    "mal_id": 61153,
+    "current_rank": 2,
+    "karma_change": 12,
+    "rank_change": 21,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1703/137216l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1703/137216.jpg"
     },
@@ -23,9 +81,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yoez9n/pok\u00e9mon_horizons_the_series_episode_162/",
     "mal_id": 53876,
-    "current_rank": 1,
+    "current_rank": 3,
     "karma_change": 28,
-    "rank_change": 57,
+    "rank_change": 55,
     "season": "fall"
   },
   {
@@ -52,9 +110,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yojxri/the_vermilion_mask_shuiro_no_kamen_episode_11/",
     "mal_id": 61999,
-    "current_rank": 2,
+    "current_rank": 4,
     "karma_change": -13,
-    "rank_change": 43,
+    "rank_change": 41,
     "season": "fall"
   },
   {
@@ -81,9 +139,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yob8ap/sgt_frog_keroro_gunsou_episode_12_discussion/",
     "mal_id": 63157,
-    "current_rank": 3,
+    "current_rank": 5,
     "karma_change": -3,
-    "rank_change": 59,
+    "rank_change": 57,
     "season": "fall"
   },
   {
@@ -110,9 +168,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yo8rt7/ghost_meets_gal_episode_13_discussion/",
     "mal_id": 64718,
-    "current_rank": 4,
+    "current_rank": 6,
     "karma_change": 0,
-    "rank_change": 63,
+    "rank_change": 61,
     "season": "fall"
   },
   {
@@ -147,9 +205,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yocd4b/rilakkuma_episode_37_discussion/",
     "mal_id": 60153,
-    "current_rank": 5,
+    "current_rank": 7,
     "karma_change": 0,
-    "rank_change": 63,
+    "rank_change": 61,
     "season": "fall"
   }
 ]
