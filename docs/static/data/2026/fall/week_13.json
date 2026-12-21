@@ -56,5 +56,42 @@
     "karma_change": 0,
     "rank_change": 65,
     "season": "fall"
+  },
+  {
+    "images": {
+      "large": "https://myanimelist.net/images/anime/1956/155696l.jpg",
+      "medium": "https://myanimelist.net/images/anime/1956/155696.jpg"
+    },
+    "title": "Rilakkuma",
+    "title_english": "Rilakkuma",
+    "num_episodes": 0,
+    "score": 6.58,
+    "streams": [
+      {
+        "name": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/"
+      },
+      {
+        "name": "Aniplus TV",
+        "url": "http://www.aniplustv.com/"
+      },
+      {
+        "name": "Muse Asia",
+        "url": "https://www.youtube.com/channel/UCGbshtvS9t-8CW11W7TooQg"
+      }
+    ],
+    "episode": "37",
+    "karma": 2,
+    "comments": 1,
+    "week_id": 13,
+    "studio": [
+      "Production I.G"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yocd4b/rilakkuma_episode_37_discussion/",
+    "mal_id": 60153,
+    "current_rank": 3,
+    "karma_change": 0,
+    "rank_change": 65,
+    "season": "fall"
   }
 ]
