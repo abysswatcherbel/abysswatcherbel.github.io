@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1800/159261l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1800/159261.jpg"
+    },
+    "title": "Ghost Meets Gal!",
+    "title_english": "",
+    "num_episodes": 0,
+    "score": 5.94,
+    "streams": {
+      "name": "youtube",
+      "service": "YouTube",
+      "url": "https://www.youtube.com/playlist?list=PLMeyOW8qY3fA",
+      "logo": null
+    },
+    "episode": "13",
+    "karma": 2,
+    "comments": 4,
+    "week_id": 13,
+    "studio": [
+      "AtoriE"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yo8rt7/ghost_meets_gal_episode_13_discussion/",
+    "mal_id": 64718,
+    "current_rank": 1,
+    "karma_change": 0,
+    "rank_change": 66,
+    "season": "fall"
+  }
+]
