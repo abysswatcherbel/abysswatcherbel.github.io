@@ -59,6 +59,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1666/160106l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1666/160106.jpg"
+    },
+    "title": "Magical\u2605Explorer",
+    "title_english": "Magical\u2605Explorer",
+    "num_episodes": 0,
+    "score": 6.93,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00384003/magical-explorer",
+      "logo": null
+    },
+    "episode": "13",
+    "karma": 256,
+    "comments": 127,
+    "week_id": 13,
+    "studio": [
+      "White Fox"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yorn3r/magical_explorer_magicalexplorer_episode_13/",
+    "mal_id": 56733,
+    "current_rank": 3,
+    "karma_change": 50,
+    "rank_change": 21,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1454/156338l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1454/156338.jpg"
     },
@@ -81,9 +110,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yon89d/a_tale_of_the_secret_saint_tensei_shita_daiseijo/",
     "mal_id": 61153,
-    "current_rank": 3,
+    "current_rank": 4,
     "karma_change": 12,
-    "rank_change": 20,
+    "rank_change": 19,
     "season": "fall"
   },
   {
@@ -110,9 +139,38 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yopnmp/im_looking_for_a_zombie_zombie_sagashitemasu/",
     "mal_id": 62524,
-    "current_rank": 4,
+    "current_rank": 5,
     "karma_change": -6,
-    "rank_change": 24,
+    "rank_change": 23,
+    "season": "fall"
+  },
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1678/160198l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1678/160198.jpg"
+    },
+    "title": "Marronnier Oukoku no Shichinin no Kishi",
+    "title_english": "The Seven Knights of the Marronnier Kingdom",
+    "num_episodes": 20,
+    "score": 6.54,
+    "streams": {
+      "name": "amazon",
+      "service": "Amazon Prime Video",
+      "url": "https://www.amazon.com/dp/B0HG6N5R36",
+      "logo": null
+    },
+    "episode": "11",
+    "karma": 70,
+    "comments": 41,
+    "week_id": 13,
+    "studio": [
+      "J.C.Staff"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yor3wb/the_seven_knights_of_the_marronnier_kingdom/",
+    "mal_id": 64326,
+    "current_rank": 6,
+    "karma_change": 0,
+    "rank_change": "returning",
     "season": "fall"
   },
   {
@@ -139,9 +197,38 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yoez9n/pok\u00e9mon_horizons_the_series_episode_162/",
     "mal_id": 53876,
-    "current_rank": 5,
+    "current_rank": 7,
     "karma_change": 28,
-    "rank_change": 53,
+    "rank_change": 51,
+    "season": "fall"
+  },
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1026/160012l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1026/160012.jpg"
+    },
+    "title": "Vertex Force",
+    "title_english": "Vertex Force",
+    "num_episodes": 0,
+    "score": 5.85,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00365619/vertex-force",
+      "logo": null
+    },
+    "episode": "12",
+    "karma": 37,
+    "comments": 43,
+    "week_id": 13,
+    "studio": [
+      "Shogakukan Music & Digital Entertainment"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yoqzur/vertex_force_episode_12_discussion_final/",
+    "mal_id": 63764,
+    "current_rank": 8,
+    "karma_change": -6,
+    "rank_change": 42,
     "season": "fall"
   },
   {
@@ -168,9 +255,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yojxri/the_vermilion_mask_shuiro_no_kamen_episode_11/",
     "mal_id": 61999,
-    "current_rank": 6,
+    "current_rank": 9,
     "karma_change": -13,
-    "rank_change": 39,
+    "rank_change": 36,
     "season": "fall"
   },
   {
@@ -197,9 +284,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yob8ap/sgt_frog_keroro_gunsou_episode_12_discussion/",
     "mal_id": 63157,
-    "current_rank": 7,
+    "current_rank": 10,
     "karma_change": -3,
-    "rank_change": 55,
+    "rank_change": 52,
     "season": "fall"
   },
   {
@@ -226,9 +313,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yo8rt7/ghost_meets_gal_episode_13_discussion/",
     "mal_id": 64718,
-    "current_rank": 8,
+    "current_rank": 11,
     "karma_change": 0,
-    "rank_change": 59,
+    "rank_change": 56,
     "season": "fall"
   },
   {
@@ -263,9 +350,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yocd4b/rilakkuma_episode_37_discussion/",
     "mal_id": 60153,
-    "current_rank": 9,
+    "current_rank": 12,
     "karma_change": 0,
-    "rank_change": 59,
+    "rank_change": 56,
     "season": "fall"
   }
 ]

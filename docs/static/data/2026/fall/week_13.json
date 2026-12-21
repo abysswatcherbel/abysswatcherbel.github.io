@@ -30,6 +30,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1857/160133l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1857/160133.jpg"
+    },
+    "title": "Black Clover 2nd Season",
+    "title_english": "Black Clover Season 2",
+    "num_episodes": 0,
+    "score": 8.89,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
+      "logo": null
+    },
+    "episode": "12",
+    "karma": 535,
+    "comments": 188,
+    "week_id": 13,
+    "studio": [
+      "Studio Pierrot"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yopp97/black_clover_season_2_episode_12_discussion/",
+    "mal_id": 61967,
+    "current_rank": 2,
+    "karma_change": 174,
+    "rank_change": 12,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1454/156338l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1454/156338.jpg"
     },
@@ -52,9 +81,38 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yon89d/a_tale_of_the_secret_saint_tensei_shita_daiseijo/",
     "mal_id": 61153,
-    "current_rank": 2,
+    "current_rank": 3,
     "karma_change": 12,
-    "rank_change": 21,
+    "rank_change": 20,
+    "season": "fall"
+  },
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1151/160025l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1151/160025.jpg"
+    },
+    "title": "#Zombie Sagashitemasu",
+    "title_english": "#I'm Looking For a Zombie",
+    "num_episodes": 0,
+    "score": 6.59,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+      "logo": null
+    },
+    "episode": "11",
+    "karma": 147,
+    "comments": 98,
+    "week_id": 13,
+    "studio": [
+      "Studio Comet"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yopnmp/im_looking_for_a_zombie_zombie_sagashitemasu/",
+    "mal_id": 62524,
+    "current_rank": 4,
+    "karma_change": -6,
+    "rank_change": 24,
     "season": "fall"
   },
   {
@@ -81,9 +139,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yoez9n/pok\u00e9mon_horizons_the_series_episode_162/",
     "mal_id": 53876,
-    "current_rank": 3,
+    "current_rank": 5,
     "karma_change": 28,
-    "rank_change": 55,
+    "rank_change": 53,
     "season": "fall"
   },
   {
@@ -110,9 +168,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yojxri/the_vermilion_mask_shuiro_no_kamen_episode_11/",
     "mal_id": 61999,
-    "current_rank": 4,
+    "current_rank": 6,
     "karma_change": -13,
-    "rank_change": 41,
+    "rank_change": 39,
     "season": "fall"
   },
   {
@@ -139,9 +197,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yob8ap/sgt_frog_keroro_gunsou_episode_12_discussion/",
     "mal_id": 63157,
-    "current_rank": 5,
+    "current_rank": 7,
     "karma_change": -3,
-    "rank_change": 57,
+    "rank_change": 55,
     "season": "fall"
   },
   {
@@ -168,9 +226,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yo8rt7/ghost_meets_gal_episode_13_discussion/",
     "mal_id": 64718,
-    "current_rank": 6,
+    "current_rank": 8,
     "karma_change": 0,
-    "rank_change": 61,
+    "rank_change": 59,
     "season": "fall"
   },
   {
@@ -205,9 +263,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yocd4b/rilakkuma_episode_37_discussion/",
     "mal_id": 60153,
-    "current_rank": 7,
+    "current_rank": 9,
     "karma_change": 0,
-    "rank_change": 61,
+    "rank_change": 59,
     "season": "fall"
   }
 ]
