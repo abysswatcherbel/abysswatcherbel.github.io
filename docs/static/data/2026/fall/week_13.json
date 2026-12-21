@@ -30,6 +30,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1299/159977l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1299/159977.jpg"
+    },
+    "title": "Shuiro no Kamen",
+    "title_english": "The Vermilion Mask",
+    "num_episodes": 0,
+    "score": 6.81,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/watch/GE00384363JAJP",
+      "logo": null
+    },
+    "episode": "11",
+    "karma": 36,
+    "comments": 13,
+    "week_id": 13,
+    "studio": [
+      "100studio"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yojxri/the_vermilion_mask_shuiro_no_kamen_episode_11/",
+    "mal_id": 61999,
+    "current_rank": 2,
+    "karma_change": -13,
+    "rank_change": 43,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1827/160110l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1827/160110.jpg"
     },
@@ -52,9 +81,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yob8ap/sgt_frog_keroro_gunsou_episode_12_discussion/",
     "mal_id": 63157,
-    "current_rank": 2,
+    "current_rank": 3,
     "karma_change": -3,
-    "rank_change": 60,
+    "rank_change": 59,
     "season": "fall"
   },
   {
@@ -81,9 +110,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yo8rt7/ghost_meets_gal_episode_13_discussion/",
     "mal_id": 64718,
-    "current_rank": 3,
+    "current_rank": 4,
     "karma_change": 0,
-    "rank_change": 64,
+    "rank_change": 63,
     "season": "fall"
   },
   {
@@ -118,9 +147,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yocd4b/rilakkuma_episode_37_discussion/",
     "mal_id": 60153,
-    "current_rank": 4,
+    "current_rank": 5,
     "karma_change": 0,
-    "rank_change": 64,
+    "rank_change": 63,
     "season": "fall"
   }
 ]
