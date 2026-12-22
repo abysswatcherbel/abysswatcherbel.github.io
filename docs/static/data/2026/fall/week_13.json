@@ -465,6 +465,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1905/159716l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1905/159716.jpg"
+    },
+    "title": "Umayuru: Full Gate!",
+    "title_english": "",
+    "num_episodes": 26,
+    "score": 7.26,
+    "streams": {
+      "name": "youtube",
+      "service": "YouTube",
+      "url": "https://www.youtube.com/playlist?list=PLNoVytAHV6zA",
+      "logo": null
+    },
+    "episode": "12",
+    "karma": 23,
+    "comments": 5,
+    "week_id": 13,
+    "studio": [
+      "AtoriE"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1ypd94f/umayuru_full_gate_episode_12_discussion/",
+    "mal_id": 64867,
+    "current_rank": 17,
+    "karma_change": 0,
+    "rank_change": "returning",
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1706/154944l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1706/154944.jpg"
     },
@@ -487,9 +516,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yp31l4/star_detective_precure_meitantei_precure_episode/",
     "mal_id": 63042,
-    "current_rank": 17,
+    "current_rank": 18,
     "karma_change": -14,
-    "rank_change": 37,
+    "rank_change": 36,
     "season": "fall"
   },
   {
@@ -516,9 +545,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yosnr1/horror_collector_kyoufu_collector_episode_11/",
     "mal_id": 63053,
-    "current_rank": 18,
+    "current_rank": 19,
     "karma_change": -8,
-    "rank_change": 39,
+    "rank_change": 38,
     "season": "fall"
   },
   {
@@ -545,9 +574,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yob8ap/sgt_frog_keroro_gunsou_episode_12_discussion/",
     "mal_id": 63157,
-    "current_rank": 19,
+    "current_rank": 20,
     "karma_change": -3,
-    "rank_change": 43,
+    "rank_change": 42,
     "season": "fall"
   },
   {
@@ -574,9 +603,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yo8rt7/ghost_meets_gal_episode_13_discussion/",
     "mal_id": 64718,
-    "current_rank": 20,
+    "current_rank": 21,
     "karma_change": 0,
-    "rank_change": 47,
+    "rank_change": 46,
     "season": "fall"
   },
   {
@@ -611,9 +640,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yocd4b/rilakkuma_episode_37_discussion/",
     "mal_id": 60153,
-    "current_rank": 21,
+    "current_rank": 22,
     "karma_change": 0,
-    "rank_change": 47,
+    "rank_change": 46,
     "season": "fall"
   }
 ]
