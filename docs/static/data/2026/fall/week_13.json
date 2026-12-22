@@ -291,6 +291,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1807/160135l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1807/160135.jpg"
+    },
+    "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+    "title_english": "Mission: Yozakura Family Season 2 Part 2",
+    "num_episodes": 0,
+    "score": 7.46,
+    "streams": {
+      "name": "disney",
+      "service": "Disney Plus",
+      "url": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb",
+      "logo": null
+    },
+    "episode": "23",
+    "karma": 73,
+    "comments": 14,
+    "week_id": 13,
+    "studio": [
+      "SILVER LINK."
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1ypc9lv/mission_yozakura_family_season_2_part_2/",
+    "mal_id": 64503,
+    "current_rank": 11,
+    "karma_change": -3,
+    "rank_change": 26,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1678/160198l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1678/160198.jpg"
     },
@@ -313,7 +342,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yor3wb/the_seven_knights_of_the_marronnier_kingdom/",
     "mal_id": 64326,
-    "current_rank": 11,
+    "current_rank": 12,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "fall"
@@ -342,9 +371,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yoez9n/pok\u00e9mon_horizons_the_series_episode_162/",
     "mal_id": 53876,
-    "current_rank": 12,
+    "current_rank": 13,
     "karma_change": 28,
-    "rank_change": 46,
+    "rank_change": 45,
     "season": "fall"
   },
   {
@@ -371,9 +400,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypajlm/ace_of_the_diamond_act_ii_season_2_part_2_diamond/",
     "mal_id": 64505,
-    "current_rank": 13,
+    "current_rank": 14,
     "karma_change": 6,
-    "rank_change": 36,
+    "rank_change": 35,
     "season": "fall"
   },
   {
@@ -400,9 +429,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yoqzur/vertex_force_episode_12_discussion_final/",
     "mal_id": 63764,
-    "current_rank": 14,
+    "current_rank": 15,
     "karma_change": -6,
-    "rank_change": 36,
+    "rank_change": 35,
     "season": "fall"
   },
   {
@@ -429,9 +458,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yojxri/the_vermilion_mask_shuiro_no_kamen_episode_11/",
     "mal_id": 61999,
-    "current_rank": 15,
+    "current_rank": 16,
     "karma_change": -13,
-    "rank_change": 30,
+    "rank_change": 29,
     "season": "fall"
   },
   {
@@ -458,9 +487,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yp31l4/star_detective_precure_meitantei_precure_episode/",
     "mal_id": 63042,
-    "current_rank": 16,
+    "current_rank": 17,
     "karma_change": -14,
-    "rank_change": 38,
+    "rank_change": 37,
     "season": "fall"
   },
   {
@@ -487,9 +516,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yosnr1/horror_collector_kyoufu_collector_episode_11/",
     "mal_id": 63053,
-    "current_rank": 17,
+    "current_rank": 18,
     "karma_change": -8,
-    "rank_change": 40,
+    "rank_change": 39,
     "season": "fall"
   },
   {
@@ -516,9 +545,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yob8ap/sgt_frog_keroro_gunsou_episode_12_discussion/",
     "mal_id": 63157,
-    "current_rank": 18,
+    "current_rank": 19,
     "karma_change": -3,
-    "rank_change": 44,
+    "rank_change": 43,
     "season": "fall"
   },
   {
@@ -545,9 +574,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yo8rt7/ghost_meets_gal_episode_13_discussion/",
     "mal_id": 64718,
-    "current_rank": 19,
+    "current_rank": 20,
     "karma_change": 0,
-    "rank_change": 48,
+    "rank_change": 47,
     "season": "fall"
   },
   {
@@ -582,9 +611,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yocd4b/rilakkuma_episode_37_discussion/",
     "mal_id": 60153,
-    "current_rank": 20,
+    "current_rank": 21,
     "karma_change": 0,
-    "rank_change": 48,
+    "rank_change": 47,
     "season": "fall"
   }
 ]
