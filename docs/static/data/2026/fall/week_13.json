@@ -378,6 +378,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1624/159991l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1624/159991.jpg"
+    },
+    "title": "Dragon Ball Super: Beerus",
+    "title_english": "Dragon Ball Super: Beerus",
+    "num_episodes": 0,
+    "score": 8.08,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus",
+      "logo": null
+    },
+    "episode": "11",
+    "karma": 116,
+    "comments": 39,
+    "week_id": 13,
+    "studio": [
+      "Toei Animation"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yphs5w/dragon_ball_super_beerus_episode_11_discussion/",
+    "mal_id": 63367,
+    "current_rank": 14,
+    "karma_change": -44,
+    "rank_change": 13,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1800/159472l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1800/159472.jpg"
     },
@@ -400,9 +429,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypg31t/tank_chair_episode_12_discussion_final/",
     "mal_id": 63751,
-    "current_rank": 14,
+    "current_rank": 15,
     "karma_change": 15,
-    "rank_change": 25,
+    "rank_change": 24,
     "season": "fall"
   },
   {
@@ -429,9 +458,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypc9lv/mission_yozakura_family_season_2_part_2/",
     "mal_id": 64503,
-    "current_rank": 15,
+    "current_rank": 16,
     "karma_change": -3,
-    "rank_change": 22,
+    "rank_change": 21,
     "season": "fall"
   },
   {
@@ -458,7 +487,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yor3wb/the_seven_knights_of_the_marronnier_kingdom/",
     "mal_id": 64326,
-    "current_rank": 16,
+    "current_rank": 17,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "fall"
@@ -487,9 +516,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yoez9n/pok\u00e9mon_horizons_the_series_episode_162/",
     "mal_id": 53876,
-    "current_rank": 17,
+    "current_rank": 18,
     "karma_change": 28,
-    "rank_change": 41,
+    "rank_change": 40,
     "season": "fall"
   },
   {
@@ -516,9 +545,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypajlm/ace_of_the_diamond_act_ii_season_2_part_2_diamond/",
     "mal_id": 64505,
-    "current_rank": 18,
+    "current_rank": 19,
     "karma_change": 6,
-    "rank_change": 31,
+    "rank_change": 30,
     "season": "fall"
   },
   {
@@ -545,9 +574,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yoqzur/vertex_force_episode_12_discussion_final/",
     "mal_id": 63764,
-    "current_rank": 19,
+    "current_rank": 20,
     "karma_change": -6,
-    "rank_change": 31,
+    "rank_change": 30,
     "season": "fall"
   },
   {
@@ -574,9 +603,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypfh88/uncles_obsession_with_cute_things_ojisan_wa/",
     "mal_id": 62907,
-    "current_rank": 20,
+    "current_rank": 21,
     "karma_change": 6,
-    "rank_change": 36,
+    "rank_change": 35,
     "season": "fall"
   },
   {
@@ -603,9 +632,39 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yojxri/the_vermilion_mask_shuiro_no_kamen_episode_11/",
     "mal_id": 61999,
-    "current_rank": 21,
+    "current_rank": 22,
     "karma_change": -13,
-    "rank_change": 24,
+    "rank_change": 23,
+    "season": "fall"
+  },
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1903/159928l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1903/159928.jpg"
+    },
+    "title": "Hotel Inhumans 2nd Season",
+    "title_english": "Hotel Inhumans Season 2",
+    "num_episodes": 0,
+    "score": 6.84,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GXJHM3G08/hotel-inhumans",
+      "logo": null
+    },
+    "episode": "12",
+    "karma": 32,
+    "comments": 14,
+    "week_id": 13,
+    "studio": [
+      "Bridge",
+      "Aisle"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yph2x4/hotel_inhumans_season_2_episode_12_discussion/",
+    "mal_id": 62590,
+    "current_rank": 23,
+    "karma_change": -17,
+    "rank_change": 23,
     "season": "fall"
   },
   {
@@ -632,7 +691,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypd94f/umayuru_full_gate_episode_12_discussion/",
     "mal_id": 64867,
-    "current_rank": 22,
+    "current_rank": 24,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "fall"
@@ -661,9 +720,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yp31l4/star_detective_precure_meitantei_precure_episode/",
     "mal_id": 63042,
-    "current_rank": 23,
+    "current_rank": 25,
     "karma_change": -14,
-    "rank_change": 31,
+    "rank_change": 29,
     "season": "fall"
   },
   {
@@ -690,9 +749,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yosnr1/horror_collector_kyoufu_collector_episode_11/",
     "mal_id": 63053,
-    "current_rank": 24,
+    "current_rank": 26,
     "karma_change": -8,
-    "rank_change": 33,
+    "rank_change": 31,
     "season": "fall"
   },
   {
@@ -719,9 +778,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yob8ap/sgt_frog_keroro_gunsou_episode_12_discussion/",
     "mal_id": 63157,
-    "current_rank": 25,
+    "current_rank": 27,
     "karma_change": -3,
-    "rank_change": 37,
+    "rank_change": 35,
     "season": "fall"
   },
   {
@@ -748,9 +807,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yo8rt7/ghost_meets_gal_episode_13_discussion/",
     "mal_id": 64718,
-    "current_rank": 26,
+    "current_rank": 28,
     "karma_change": 0,
-    "rank_change": 41,
+    "rank_change": 39,
     "season": "fall"
   },
   {
@@ -785,9 +844,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yocd4b/rilakkuma_episode_37_discussion/",
     "mal_id": 60153,
-    "current_rank": 27,
+    "current_rank": 29,
     "karma_change": 0,
-    "rank_change": 41,
+    "rank_change": 39,
     "season": "fall"
   }
 ]
