@@ -785,6 +785,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1315/159864l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1315/159864.jpg"
+    },
+    "title": "Mahou no Shimai Lulutto Lilly Part 2",
+    "title_english": "Magical Sisters Lulutto Lilly Part 2",
+    "num_episodes": 0,
+    "score": 6.78,
+    "streams": {
+      "name": "youtube",
+      "service": "YouTube",
+      "url": "https://www.youtube.com/playlist?list=PLKPsuBIKuejMR6v7XCBOMy7Xesql1re66",
+      "logo": null
+    },
+    "episode": "24",
+    "karma": 22,
+    "comments": 8,
+    "week_id": 13,
+    "studio": [
+      "Studio Pierrot"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1ypungm/magical_sisters_luluttolilly_mahou_no_shimai/",
+    "mal_id": 63667,
+    "current_rank": 28,
+    "karma_change": 4,
+    "rank_change": 32,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1706/154944l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1706/154944.jpg"
     },
@@ -807,9 +836,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yp31l4/star_detective_precure_meitantei_precure_episode/",
     "mal_id": 63042,
-    "current_rank": 28,
+    "current_rank": 29,
     "karma_change": -14,
-    "rank_change": 26,
+    "rank_change": 25,
     "season": "fall"
   },
   {
@@ -836,9 +865,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yosnr1/horror_collector_kyoufu_collector_episode_11/",
     "mal_id": 63053,
-    "current_rank": 29,
+    "current_rank": 30,
     "karma_change": -8,
-    "rank_change": 28,
+    "rank_change": 27,
     "season": "fall"
   },
   {
@@ -860,7 +889,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yproex/wondering_mate_episode_1_discussion/",
     "mal_id": 65422,
-    "current_rank": 30,
+    "current_rank": 31,
     "karma_change": 0,
     "rank_change": "new",
     "season": "fall"
@@ -889,7 +918,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypkyr2/little_sharks_day_out_season_2_odekake_kozame/",
     "mal_id": 63125,
-    "current_rank": 31,
+    "current_rank": 32,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "fall"
@@ -918,9 +947,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yob8ap/sgt_frog_keroro_gunsou_episode_12_discussion/",
     "mal_id": 63157,
-    "current_rank": 32,
+    "current_rank": 33,
     "karma_change": -3,
-    "rank_change": 30,
+    "rank_change": 29,
     "season": "fall"
   },
   {
@@ -947,9 +976,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yo8rt7/ghost_meets_gal_episode_13_discussion/",
     "mal_id": 64718,
-    "current_rank": 33,
+    "current_rank": 34,
     "karma_change": 0,
-    "rank_change": 34,
+    "rank_change": 33,
     "season": "fall"
   },
   {
@@ -984,9 +1013,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yocd4b/rilakkuma_episode_37_discussion/",
     "mal_id": 60153,
-    "current_rank": 34,
+    "current_rank": 35,
     "karma_change": 0,
-    "rank_change": 34,
+    "rank_change": 33,
     "season": "fall"
   }
 ]
