@@ -465,6 +465,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1518/160127l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1518/160127.jpg"
+    },
+    "title": "Mahou Shoujo Ikusei Keikaku: Restart",
+    "title_english": "",
+    "num_episodes": 0,
+    "score": 6.65,
+    "streams": {
+      "name": "youtube",
+      "service": "YouTube",
+      "url": "https://www.youtube.com/@mahoiku2official",
+      "logo": null
+    },
+    "episode": "12",
+    "karma": 137,
+    "comments": 148,
+    "week_id": 13,
+    "studio": [
+      "SynergySP"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yqctjb/magical_girl_raising_project_restart_mahou_shoujo/",
+    "mal_id": 54344,
+    "current_rank": 17,
+    "karma_change": 38,
+    "rank_change": 19,
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1732/159886l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1732/159886.jpg"
     },
@@ -487,9 +516,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypg281/even_though_im_a_super_timid_noble_girl_i/",
     "mal_id": 62753,
-    "current_rank": 17,
+    "current_rank": 18,
     "karma_change": 15,
-    "rank_change": 16,
+    "rank_change": 15,
     "season": "fall"
   },
   {
@@ -516,9 +545,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yphs5w/dragon_ball_super_beerus_episode_11_discussion/",
     "mal_id": 63367,
-    "current_rank": 18,
+    "current_rank": 19,
     "karma_change": -44,
-    "rank_change": 9,
+    "rank_change": 8,
     "season": "fall"
   },
   {
@@ -545,9 +574,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypg31t/tank_chair_episode_12_discussion_final/",
     "mal_id": 63751,
-    "current_rank": 19,
+    "current_rank": 20,
     "karma_change": 15,
-    "rank_change": 20,
+    "rank_change": 19,
     "season": "fall"
   },
   {
@@ -574,9 +603,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypc9lv/mission_yozakura_family_season_2_part_2/",
     "mal_id": 64503,
-    "current_rank": 20,
+    "current_rank": 21,
     "karma_change": -3,
-    "rank_change": 17,
+    "rank_change": 16,
     "season": "fall"
   },
   {
@@ -603,7 +632,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yor3wb/the_seven_knights_of_the_marronnier_kingdom/",
     "mal_id": 64326,
-    "current_rank": 21,
+    "current_rank": 22,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "fall"
@@ -632,9 +661,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypi1dp/from_far_away_kanata_kara_episode_12_discussion/",
     "mal_id": 63753,
-    "current_rank": 22,
+    "current_rank": 23,
     "karma_change": -8,
-    "rank_change": 18,
+    "rank_change": 17,
     "season": "fall"
   },
   {
@@ -661,9 +690,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypi5ow/my_girlfriends_friend_kanojo_no_tomodachi_episode/",
     "mal_id": 64131,
-    "current_rank": 23,
+    "current_rank": 24,
     "karma_change": -2,
-    "rank_change": 20,
+    "rank_change": 19,
     "season": "fall"
   },
   {
@@ -690,9 +719,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yoez9n/pok\u00e9mon_horizons_the_series_episode_162/",
     "mal_id": 53876,
-    "current_rank": 24,
+    "current_rank": 25,
     "karma_change": 28,
-    "rank_change": 34,
+    "rank_change": 33,
     "season": "fall"
   },
   {
@@ -719,9 +748,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypajlm/ace_of_the_diamond_act_ii_season_2_part_2_diamond/",
     "mal_id": 64505,
-    "current_rank": 25,
+    "current_rank": 26,
     "karma_change": 6,
-    "rank_change": 24,
+    "rank_change": 23,
     "season": "fall"
   },
   {
@@ -748,9 +777,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yoqzur/vertex_force_episode_12_discussion_final/",
     "mal_id": 63764,
-    "current_rank": 26,
+    "current_rank": 27,
     "karma_change": -6,
-    "rank_change": 24,
+    "rank_change": 23,
     "season": "fall"
   },
   {
@@ -777,9 +806,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypfh88/uncles_obsession_with_cute_things_ojisan_wa/",
     "mal_id": 62907,
-    "current_rank": 27,
+    "current_rank": 28,
     "karma_change": 6,
-    "rank_change": 29,
+    "rank_change": 28,
     "season": "fall"
   },
   {
@@ -806,9 +835,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yojxri/the_vermilion_mask_shuiro_no_kamen_episode_11/",
     "mal_id": 61999,
-    "current_rank": 28,
+    "current_rank": 29,
     "karma_change": -13,
-    "rank_change": 17,
+    "rank_change": 16,
     "season": "fall"
   },
   {
@@ -836,9 +865,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yph2x4/hotel_inhumans_season_2_episode_12_discussion/",
     "mal_id": 62590,
-    "current_rank": 29,
+    "current_rank": 30,
     "karma_change": -17,
-    "rank_change": 17,
+    "rank_change": 16,
     "season": "fall"
   },
   {
@@ -865,7 +894,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypd94f/umayuru_full_gate_episode_12_discussion/",
     "mal_id": 64867,
-    "current_rank": 30,
+    "current_rank": 31,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "fall"
@@ -894,9 +923,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypungm/magical_sisters_luluttolilly_mahou_no_shimai/",
     "mal_id": 63667,
-    "current_rank": 31,
+    "current_rank": 32,
     "karma_change": 4,
-    "rank_change": 29,
+    "rank_change": 28,
     "season": "fall"
   },
   {
@@ -923,9 +952,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yp31l4/star_detective_precure_meitantei_precure_episode/",
     "mal_id": 63042,
-    "current_rank": 32,
+    "current_rank": 33,
     "karma_change": -14,
-    "rank_change": 22,
+    "rank_change": 21,
     "season": "fall"
   },
   {
@@ -952,9 +981,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yosnr1/horror_collector_kyoufu_collector_episode_11/",
     "mal_id": 63053,
-    "current_rank": 33,
+    "current_rank": 34,
     "karma_change": -8,
-    "rank_change": 24,
+    "rank_change": 23,
     "season": "fall"
   },
   {
@@ -976,7 +1005,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yproex/wondering_mate_episode_1_discussion/",
     "mal_id": 65422,
-    "current_rank": 34,
+    "current_rank": 35,
     "karma_change": 0,
     "rank_change": "new",
     "season": "fall"
@@ -1005,7 +1034,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypkyr2/little_sharks_day_out_season_2_odekake_kozame/",
     "mal_id": 63125,
-    "current_rank": 35,
+    "current_rank": 36,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "fall"
@@ -1034,9 +1063,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yob8ap/sgt_frog_keroro_gunsou_episode_12_discussion/",
     "mal_id": 63157,
-    "current_rank": 36,
+    "current_rank": 37,
     "karma_change": -3,
-    "rank_change": 26,
+    "rank_change": 25,
     "season": "fall"
   },
   {
@@ -1063,9 +1092,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yo8rt7/ghost_meets_gal_episode_13_discussion/",
     "mal_id": 64718,
-    "current_rank": 37,
+    "current_rank": 38,
     "karma_change": 0,
-    "rank_change": 30,
+    "rank_change": 29,
     "season": "fall"
   },
   {
@@ -1100,9 +1129,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yocd4b/rilakkuma_episode_37_discussion/",
     "mal_id": 60153,
-    "current_rank": 38,
+    "current_rank": 39,
     "karma_change": 0,
-    "rank_change": 30,
+    "rank_change": 29,
     "season": "fall"
   }
 ]
