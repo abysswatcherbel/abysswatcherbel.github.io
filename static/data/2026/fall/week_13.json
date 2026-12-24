@@ -1191,6 +1191,35 @@
   },
   {
     "images": {
+      "large": "https://myanimelist.net/images/anime/1635/156342l.jpg",
+      "medium": "https://myanimelist.net/images/anime/1635/156342.jpg"
+    },
+    "title": "Odekake Kozame 2nd Season",
+    "title_english": "",
+    "num_episodes": 0,
+    "score": null,
+    "streams": {
+      "name": "youtube",
+      "service": "YouTube",
+      "url": "https://www.youtube.com/@odekake-kozame",
+      "logo": null
+    },
+    "episode": "97",
+    "karma": 10,
+    "comments": 1,
+    "week_id": 13,
+    "studio": [
+      "ENGI"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yr8z3f/little_sharks_day_out_season_2_odekake_kozame/",
+    "mal_id": 63125,
+    "current_rank": 42,
+    "karma_change": 0,
+    "rank_change": "returning",
+    "season": "fall"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1565/161005l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1565/161005.jpg"
     },
@@ -1208,7 +1237,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yproex/wondering_mate_episode_1_discussion/",
     "mal_id": 65422,
-    "current_rank": 42,
+    "current_rank": 43,
     "karma_change": 0,
     "rank_change": "new",
     "season": "fall"
@@ -1237,7 +1266,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ypkyr2/little_sharks_day_out_season_2_odekake_kozame/",
     "mal_id": 63125,
-    "current_rank": 43,
+    "current_rank": 44,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "fall"
@@ -1266,9 +1295,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yob8ap/sgt_frog_keroro_gunsou_episode_12_discussion/",
     "mal_id": 63157,
-    "current_rank": 44,
+    "current_rank": 45,
     "karma_change": -3,
-    "rank_change": 18,
+    "rank_change": 17,
     "season": "fall"
   },
   {
@@ -1295,9 +1324,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yr1p7t/battle_spirits_re_zekkai_no_ku_episode_11/",
     "mal_id": 63818,
-    "current_rank": 45,
+    "current_rank": 46,
     "karma_change": 3,
-    "rank_change": 23,
+    "rank_change": 22,
     "season": "fall"
   },
   {
@@ -1324,9 +1353,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yo8rt7/ghost_meets_gal_episode_13_discussion/",
     "mal_id": 64718,
-    "current_rank": 46,
+    "current_rank": 47,
     "karma_change": 0,
-    "rank_change": 21,
+    "rank_change": 20,
     "season": "fall"
   },
   {
@@ -1361,9 +1390,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yocd4b/rilakkuma_episode_37_discussion/",
     "mal_id": 60153,
-    "current_rank": 47,
+    "current_rank": 48,
     "karma_change": 0,
-    "rank_change": 21,
+    "rank_change": 20,
     "season": "fall"
   }
 ]
