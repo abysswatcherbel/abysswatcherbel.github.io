@@ -1531,5 +1531,34 @@
     "karma_change": 0,
     "rank_change": 15,
     "season": "fall"
+  },
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1529/159518l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1529/159518.jpg"
+    },
+    "title": "Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen",
+    "title_english": "The Prince of Tennis II U-17 World Cup: Final Member Selection Match",
+    "num_episodes": 0,
+    "score": 6.53,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/G65VP3106/the-prince-of-tennis-ii",
+      "logo": null
+    },
+    "episode": "13",
+    "karma": 0,
+    "comments": 4,
+    "week_id": 13,
+    "studio": [
+      "M.S.C"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yrwyh8/the_prince_of_tennis_ii_u17_world_cup_final/",
+    "mal_id": 62534,
+    "current_rank": 54,
+    "karma_change": -3,
+    "rank_change": 11,
+    "season": "fall"
   }
 ]
