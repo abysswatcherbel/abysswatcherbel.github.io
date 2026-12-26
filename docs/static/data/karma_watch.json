@@ -1569032,7 +1569032,7 @@
         "title_english": "The Iceblade Sorcerer Shall Rule the World II",
         "episode": "12",
         "created_at": "2026-12-24 19:00:03",
-        "updated_at": "2026-12-26 16:00:02",
+        "updated_at": "2026-12-26 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1569217,6 +1569217,10 @@
             {
                 "hour": 46.0,
                 "karma": 111
+            },
+            {
+                "hour": 47.0,
+                "karma": 110
             }
         ],
         "images": {
@@ -1569234,7 +1569238,7 @@
         "title_english": "",
         "episode": "145",
         "created_at": "2026-12-25 07:00:02",
-        "updated_at": "2026-12-26 16:00:02",
+        "updated_at": "2026-12-26 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1569371,6 +1569375,10 @@
             {
                 "hour": 33.0,
                 "karma": 2
+            },
+            {
+                "hour": 34.0,
+                "karma": 2
             }
         ],
         "images": {
@@ -1569388,7 +1569396,7 @@
         "title_english": "Devils' Crest",
         "episode": "9",
         "created_at": "2026-12-25 13:00:02",
-        "updated_at": "2026-12-26 16:00:02",
+        "updated_at": "2026-12-26 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1569501,6 +1569509,10 @@
             {
                 "hour": 28.0,
                 "karma": 35
+            },
+            {
+                "hour": 29.0,
+                "karma": 36
             }
         ],
         "images": {
@@ -1569518,7 +1569530,7 @@
         "title_english": "A Certain Dark Item",
         "episode": "11",
         "created_at": "2026-12-25 16:00:03",
-        "updated_at": "2026-12-26 16:00:02",
+        "updated_at": "2026-12-26 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1569619,6 +1569631,10 @@
             {
                 "hour": 24.0,
                 "karma": 355
+            },
+            {
+                "hour": 25.0,
+                "karma": 364
             }
         ],
         "images": {
@@ -1569636,7 +1569652,7 @@
         "title_english": "Firefly Wedding",
         "episode": "12",
         "created_at": "2026-12-25 16:00:03",
-        "updated_at": "2026-12-26 16:00:02",
+        "updated_at": "2026-12-26 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1569737,6 +1569753,10 @@
             {
                 "hour": 25.0,
                 "karma": 215
+            },
+            {
+                "hour": 26.0,
+                "karma": 217
             }
         ],
         "images": {
@@ -1569754,7 +1569774,7 @@
         "title_english": "Tokyo Revengers: War of the Three Titan Arc",
         "episode": "13",
         "created_at": "2026-12-25 18:00:03",
-        "updated_at": "2026-12-26 16:00:02",
+        "updated_at": "2026-12-26 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1569847,6 +1569867,10 @@
             {
                 "hour": 23.0,
                 "karma": 57
+            },
+            {
+                "hour": 24.0,
+                "karma": 63
             }
         ],
         "images": {
@@ -1569864,7 +1569888,7 @@
         "title_english": "",
         "episode": "14",
         "created_at": "2026-12-26 01:00:02",
-        "updated_at": "2026-12-26 16:00:02",
+        "updated_at": "2026-12-26 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1569929,6 +1569953,10 @@
             {
                 "hour": 15.0,
                 "karma": 2
+            },
+            {
+                "hour": 16.0,
+                "karma": 1
             }
         ],
         "images": {
@@ -1569946,7 +1569974,7 @@
         "title_english": "Rilakkuma",
         "episode": "38",
         "created_at": "2026-12-26 03:00:02",
-        "updated_at": "2026-12-26 16:00:02",
+        "updated_at": "2026-12-26 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1570003,6 +1570031,10 @@
             {
                 "hour": 14.0,
                 "karma": 0
+            },
+            {
+                "hour": 15.0,
+                "karma": 0
             }
         ],
         "images": {
@@ -1570020,7 +1570052,7 @@
         "title_english": "The Vermilion Mask",
         "episode": "12",
         "created_at": "2026-12-26 10:00:03",
-        "updated_at": "2026-12-26 16:00:02",
+        "updated_at": "2026-12-26 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1570049,6 +1570081,10 @@
             {
                 "hour": 6.0,
                 "karma": 10
+            },
+            {
+                "hour": 7.0,
+                "karma": 9
             }
         ],
         "images": {
@@ -1570066,11 +1570102,15 @@
         "title_english": "Black Clover Season 2",
         "episode": "13",
         "created_at": "2026-12-26 16:00:02",
-        "updated_at": "2026-12-26 16:00:02",
+        "updated_at": "2026-12-26 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
                 "karma": 50
+            },
+            {
+                "hour": 2.0,
+                "karma": 149
             }
         ],
         "images": {
@@ -1570088,11 +1570128,15 @@
         "title_english": "The Seven Knights of the Marronnier Kingdom",
         "episode": "12",
         "created_at": "2026-12-26 16:00:02",
-        "updated_at": "2026-12-26 16:00:02",
+        "updated_at": "2026-12-26 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
                 "karma": 14
+            },
+            {
+                "hour": 2.0,
+                "karma": 26
             }
         ],
         "images": {
@@ -1570110,11 +1570154,15 @@
         "title_english": "#I'm Looking For a Zombie",
         "episode": "12",
         "created_at": "2026-12-26 16:00:02",
-        "updated_at": "2026-12-26 16:00:02",
+        "updated_at": "2026-12-26 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
                 "karma": 34
+            },
+            {
+                "hour": 2.0,
+                "karma": 56
             }
         ],
         "images": {
