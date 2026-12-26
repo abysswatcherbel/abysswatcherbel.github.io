@@ -1569242,7 +1569242,7 @@
         "title_english": "",
         "episode": "145",
         "created_at": "2026-12-25 07:00:02",
-        "updated_at": "2026-12-26 22:00:03",
+        "updated_at": "2026-12-26 23:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1569403,6 +1569403,10 @@
             {
                 "hour": 39.0,
                 "karma": 1
+            },
+            {
+                "hour": 40.0,
+                "karma": 3
             }
         ],
         "images": {
@@ -1569420,7 +1569424,7 @@
         "title_english": "Devils' Crest",
         "episode": "9",
         "created_at": "2026-12-25 13:00:02",
-        "updated_at": "2026-12-26 22:00:03",
+        "updated_at": "2026-12-26 23:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1569557,6 +1569561,10 @@
             {
                 "hour": 34.0,
                 "karma": 37
+            },
+            {
+                "hour": 35.0,
+                "karma": 33
             }
         ],
         "images": {
@@ -1569574,7 +1569582,7 @@
         "title_english": "A Certain Dark Item",
         "episode": "11",
         "created_at": "2026-12-25 16:00:03",
-        "updated_at": "2026-12-26 22:00:03",
+        "updated_at": "2026-12-26 23:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1569699,6 +1569707,10 @@
             {
                 "hour": 30.0,
                 "karma": 371
+            },
+            {
+                "hour": 31.0,
+                "karma": 366
             }
         ],
         "images": {
@@ -1569716,7 +1569728,7 @@
         "title_english": "Firefly Wedding",
         "episode": "12",
         "created_at": "2026-12-25 16:00:03",
-        "updated_at": "2026-12-26 22:00:03",
+        "updated_at": "2026-12-26 23:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1569841,6 +1569853,10 @@
             {
                 "hour": 31.0,
                 "karma": 230
+            },
+            {
+                "hour": 32.0,
+                "karma": 231
             }
         ],
         "images": {
@@ -1569858,7 +1569874,7 @@
         "title_english": "Tokyo Revengers: War of the Three Titan Arc",
         "episode": "13",
         "created_at": "2026-12-25 18:00:03",
-        "updated_at": "2026-12-26 22:00:03",
+        "updated_at": "2026-12-26 23:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1569975,6 +1569991,10 @@
             {
                 "hour": 29.0,
                 "karma": 58
+            },
+            {
+                "hour": 30.0,
+                "karma": 60
             }
         ],
         "images": {
@@ -1569992,7 +1570012,7 @@
         "title_english": "",
         "episode": "14",
         "created_at": "2026-12-26 01:00:02",
-        "updated_at": "2026-12-26 22:00:03",
+        "updated_at": "2026-12-26 23:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1570081,6 +1570101,10 @@
             {
                 "hour": 21.0,
                 "karma": 2
+            },
+            {
+                "hour": 22.0,
+                "karma": 2
             }
         ],
         "images": {
@@ -1570098,7 +1570122,7 @@
         "title_english": "Rilakkuma",
         "episode": "38",
         "created_at": "2026-12-26 03:00:02",
-        "updated_at": "2026-12-26 22:00:03",
+        "updated_at": "2026-12-26 23:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1570179,6 +1570203,10 @@
             {
                 "hour": 20.0,
                 "karma": 0
+            },
+            {
+                "hour": 21.0,
+                "karma": 0
             }
         ],
         "images": {
@@ -1570196,7 +1570224,7 @@
         "title_english": "The Vermilion Mask",
         "episode": "12",
         "created_at": "2026-12-26 10:00:03",
-        "updated_at": "2026-12-26 22:00:03",
+        "updated_at": "2026-12-26 23:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1570249,6 +1570277,10 @@
             {
                 "hour": 12.0,
                 "karma": 27
+            },
+            {
+                "hour": 13.0,
+                "karma": 27
             }
         ],
         "images": {
@@ -1570266,7 +1570298,7 @@
         "title_english": "Black Clover Season 2",
         "episode": "13",
         "created_at": "2026-12-26 16:00:02",
-        "updated_at": "2026-12-26 22:00:03",
+        "updated_at": "2026-12-26 23:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1570295,6 +1570327,10 @@
             {
                 "hour": 7.0,
                 "karma": 354
+            },
+            {
+                "hour": 8.0,
+                "karma": 379
             }
         ],
         "images": {
@@ -1570312,7 +1570348,7 @@
         "title_english": "The Seven Knights of the Marronnier Kingdom",
         "episode": "12",
         "created_at": "2026-12-26 16:00:02",
-        "updated_at": "2026-12-26 22:00:03",
+        "updated_at": "2026-12-26 23:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1570341,6 +1570377,10 @@
             {
                 "hour": 7.0,
                 "karma": 51
+            },
+            {
+                "hour": 8.0,
+                "karma": 54
             }
         ],
         "images": {
@@ -1570358,7 +1570398,7 @@
         "title_english": "#I'm Looking For a Zombie",
         "episode": "12",
         "created_at": "2026-12-26 16:00:02",
-        "updated_at": "2026-12-26 22:00:03",
+        "updated_at": "2026-12-26 23:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1570387,6 +1570427,10 @@
             {
                 "hour": 7.0,
                 "karma": 119
+            },
+            {
+                "hour": 8.0,
+                "karma": 129
             }
         ],
         "images": {
@@ -1570404,7 +1570448,7 @@
         "title_english": "Horror Collector",
         "episode": "12",
         "created_at": "2026-12-26 18:00:02",
-        "updated_at": "2026-12-26 22:00:03",
+        "updated_at": "2026-12-26 23:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1570425,6 +1570469,10 @@
             {
                 "hour": 5.0,
                 "karma": 6
+            },
+            {
+                "hour": 6.0,
+                "karma": 6
             }
         ],
         "images": {
@@ -1570442,7 +1570490,7 @@
         "title_english": "Even the Student Council Has Its Holes!",
         "episode": "12",
         "created_at": "2026-12-26 18:00:02",
-        "updated_at": "2026-12-26 22:00:03",
+        "updated_at": "2026-12-26 23:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1570463,6 +1570511,10 @@
             {
                 "hour": 5.0,
                 "karma": 440
+            },
+            {
+                "hour": 6.0,
+                "karma": 489
             }
         ],
         "images": {
