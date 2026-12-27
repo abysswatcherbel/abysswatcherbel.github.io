@@ -1,6 +1,64 @@
 [
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1531/159988l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1531/159988.jpg"
+    },
+    "title": "Toaru Anbu no Item",
+    "title_english": "A Certain Dark Item",
+    "num_episodes": 0,
+    "score": 7.36,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item",
+      "logo": null
+    },
+    "episode": "11",
+    "karma": 390,
+    "comments": 204,
+    "week_id": 1,
+    "studio": [
+      "J.C.Staff"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1ytd2kc/a_certain_dark_item_toaru_anbu_no_item_episode_11/",
+    "mal_id": 61014,
+    "current_rank": 1,
+    "karma_change": 56,
+    "rank_change": 14,
+    "season": "winter"
+  },
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1172/159893l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1172/159893.jpg"
+    },
+    "title": "Hotaru no Yomeiri",
+    "title_english": "Firefly Wedding",
+    "num_episodes": 0,
+    "score": 7.73,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00383999",
+      "logo": null
+    },
+    "episode": "12",
+    "karma": 245,
+    "comments": 96,
+    "week_id": 1,
+    "studio": [
+      "David Production"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1ytciq8/firefly_wedding_hotaru_no_yomeiri_episode_12/",
+    "mal_id": 63293,
+    "current_rank": 2,
+    "karma_change": 13,
+    "rank_change": 16,
+    "season": "winter"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1551/158889l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1551/158889.jpg"
     },
@@ -18,9 +76,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt9hj4/devils_crest_demons_crest_episode_9_discussion/",
     "mal_id": 63045,
-    "current_rank": 1,
+    "current_rank": 3,
     "karma_change": -15,
-    "rank_change": 46,
+    "rank_change": 44,
     "season": "winter"
   },
   {
@@ -47,7 +105,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt4x7a/beyblade_x_episode_145_discussion/",
     "mal_id": 56566,
-    "current_rank": 2,
+    "current_rank": 4,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
