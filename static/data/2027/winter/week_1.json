@@ -1,6 +1,30 @@
 [
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1551/158889l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1551/158889.jpg"
+    },
+    "title": "Demons' Crest",
+    "title_english": "Devils' Crest",
+    "num_episodes": 0,
+    "score": 6.14,
+    "streams": null,
+    "episode": "9",
+    "karma": 37,
+    "comments": 20,
+    "week_id": 1,
+    "studio": [
+      "Production I.G"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yt9hj4/devils_crest_demons_crest_episode_9_discussion/",
+    "mal_id": 63045,
+    "current_rank": 1,
+    "karma_change": -15,
+    "rank_change": 46,
+    "season": "winter"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1394/145458l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1394/145458.jpg"
     },
@@ -23,7 +47,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt4x7a/beyblade_x_episode_145_discussion/",
     "mal_id": 56566,
-    "current_rank": 1,
+    "current_rank": 2,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
