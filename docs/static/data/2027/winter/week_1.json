@@ -88,6 +88,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1299/159977l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1299/159977.jpg"
+    },
+    "title": "Shuiro no Kamen",
+    "title_english": "The Vermilion Mask",
+    "num_episodes": 0,
+    "score": 6.81,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/watch/GE00384363JAJP",
+      "logo": null
+    },
+    "episode": "12",
+    "karma": 47,
+    "comments": 29,
+    "week_id": 1,
+    "studio": [
+      "100studio"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1ytwpxn/the_vermilion_mask_shuiro_no_kamen_episode_12/",
+    "mal_id": 61999,
+    "current_rank": 4,
+    "karma_change": 11,
+    "rank_change": 49,
+    "season": "winter"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1551/158889l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1551/158889.jpg"
     },
@@ -105,9 +134,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt9hj4/devils_crest_demons_crest_episode_9_discussion/",
     "mal_id": 63045,
-    "current_rank": 4,
+    "current_rank": 5,
     "karma_change": -15,
-    "rank_change": 43,
+    "rank_change": 42,
     "season": "winter"
   },
   {
@@ -134,9 +163,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytnvww/ghost_meets_gal_episode_14_discussion_final/",
     "mal_id": 64718,
-    "current_rank": 5,
+    "current_rank": 6,
     "karma_change": 1,
-    "rank_change": 63,
+    "rank_change": 62,
     "season": "winter"
   },
   {
@@ -163,7 +192,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt4x7a/beyblade_x_episode_145_discussion/",
     "mal_id": 56566,
-    "current_rank": 6,
+    "current_rank": 7,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
@@ -200,9 +229,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytpd3s/rilakkuma_episode_38_discussion/",
     "mal_id": 60153,
-    "current_rank": 7,
+    "current_rank": 8,
     "karma_change": -1,
-    "rank_change": 62,
+    "rank_change": 61,
     "season": "winter"
   }
 ]
