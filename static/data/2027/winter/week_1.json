@@ -1,6 +1,35 @@
 [
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1857/160133l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1857/160133.jpg"
+    },
+    "title": "Black Clover 2nd Season",
+    "title_english": "Black Clover Season 2",
+    "num_episodes": 0,
+    "score": 8.89,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover",
+      "logo": null
+    },
+    "episode": "13",
+    "karma": 615,
+    "comments": 202,
+    "week_id": 1,
+    "studio": [
+      "Studio Pierrot"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yu2tt2/black_clover_season_2_episode_13_discussion_final/",
+    "mal_id": 61967,
+    "current_rank": 1,
+    "karma_change": 80,
+    "rank_change": 7,
+    "season": "winter"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1531/159988l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1531/159988.jpg"
     },
@@ -23,9 +52,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytd2kc/a_certain_dark_item_toaru_anbu_no_item_episode_11/",
     "mal_id": 61014,
-    "current_rank": 1,
+    "current_rank": 2,
     "karma_change": 56,
-    "rank_change": 14,
+    "rank_change": 13,
     "season": "winter"
   },
   {
@@ -52,9 +81,67 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytciq8/firefly_wedding_hotaru_no_yomeiri_episode_12/",
     "mal_id": 63293,
-    "current_rank": 2,
+    "current_rank": 3,
     "karma_change": 13,
-    "rank_change": 16,
+    "rank_change": 15,
+    "season": "winter"
+  },
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1151/160025l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1151/160025.jpg"
+    },
+    "title": "#Zombie Sagashitemasu",
+    "title_english": "#I'm Looking For a Zombie",
+    "num_episodes": 0,
+    "score": 6.59,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie",
+      "logo": null
+    },
+    "episode": "12",
+    "karma": 200,
+    "comments": 120,
+    "week_id": 1,
+    "studio": [
+      "Studio Comet"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yu2bjd/im_looking_for_a_zombie_zombie_sagashitemasu/",
+    "mal_id": 62524,
+    "current_rank": 4,
+    "karma_change": 53,
+    "rank_change": 24,
+    "season": "winter"
+  },
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1678/160198l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1678/160198.jpg"
+    },
+    "title": "Marronnier Oukoku no Shichinin no Kishi",
+    "title_english": "The Seven Knights of the Marronnier Kingdom",
+    "num_episodes": 20,
+    "score": 6.54,
+    "streams": {
+      "name": "amazon",
+      "service": "Amazon Prime Video",
+      "url": "https://www.amazon.com/dp/B0HG6N5R36",
+      "logo": null
+    },
+    "episode": "12",
+    "karma": 74,
+    "comments": 39,
+    "week_id": 1,
+    "studio": [
+      "J.C.Staff"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yu2eh9/the_seven_knights_of_the_marronnier_kingdom/",
+    "mal_id": 64326,
+    "current_rank": 5,
+    "karma_change": 4,
+    "rank_change": 36,
     "season": "winter"
   },
   {
@@ -81,9 +168,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytf7gd/tokyo_revengers_war_of_the_three_titans_arc_tokyo/",
     "mal_id": 59088,
-    "current_rank": 3,
+    "current_rank": 6,
     "karma_change": 7,
-    "rank_change": 42,
+    "rank_change": 39,
     "season": "winter"
   },
   {
@@ -110,9 +197,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytwpxn/the_vermilion_mask_shuiro_no_kamen_episode_12/",
     "mal_id": 61999,
-    "current_rank": 4,
+    "current_rank": 7,
     "karma_change": 11,
-    "rank_change": 49,
+    "rank_change": 46,
     "season": "winter"
   },
   {
@@ -134,9 +221,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt9hj4/devils_crest_demons_crest_episode_9_discussion/",
     "mal_id": 63045,
-    "current_rank": 5,
+    "current_rank": 8,
     "karma_change": -15,
-    "rank_change": 42,
+    "rank_change": 39,
     "season": "winter"
   },
   {
@@ -163,9 +250,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytnvww/ghost_meets_gal_episode_14_discussion_final/",
     "mal_id": 64718,
-    "current_rank": 6,
+    "current_rank": 9,
     "karma_change": 1,
-    "rank_change": 62,
+    "rank_change": 59,
     "season": "winter"
   },
   {
@@ -192,7 +279,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt4x7a/beyblade_x_episode_145_discussion/",
     "mal_id": 56566,
-    "current_rank": 7,
+    "current_rank": 10,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
@@ -229,9 +316,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytpd3s/rilakkuma_episode_38_discussion/",
     "mal_id": 60153,
-    "current_rank": 8,
+    "current_rank": 11,
     "karma_change": -1,
-    "rank_change": 61,
+    "rank_change": 58,
     "season": "winter"
   }
 ]
