@@ -1571552,7 +1571552,7 @@
         "title_english": "Horror Collector",
         "episode": "12",
         "created_at": "2026-12-26 18:00:02",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1571741,6 +1571741,10 @@
             {
                 "hour": 47.0,
                 "karma": 15
+            },
+            {
+                "hour": 48.0,
+                "karma": 16
             }
         ],
         "images": {
@@ -1571758,7 +1571762,7 @@
         "title_english": "Even the Student Council Has Its Holes!",
         "episode": "12",
         "created_at": "2026-12-26 18:00:02",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1571947,6 +1571951,10 @@
             {
                 "hour": 47.0,
                 "karma": 963
+            },
+            {
+                "hour": 48.0,
+                "karma": 972
             }
         ],
         "images": {
@@ -1571964,7 +1571972,7 @@
         "title_english": "",
         "episode": "47",
         "created_at": "2026-12-27 02:00:03",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1572121,6 +1572129,10 @@
             {
                 "hour": 38.0,
                 "karma": 32
+            },
+            {
+                "hour": 39.0,
+                "karma": 33
             }
         ],
         "images": {
@@ -1572138,7 +1572150,7 @@
         "title_english": "Mission: Yozakura Family Season 2 Part 2",
         "episode": "24",
         "created_at": "2026-12-27 09:00:02",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1572267,6 +1572279,10 @@
             {
                 "hour": 31.0,
                 "karma": 108
+            },
+            {
+                "hour": 32.0,
+                "karma": 107
             }
         ],
         "images": {
@@ -1572284,7 +1572300,7 @@
         "title_english": "Blue Box Season 2",
         "episode": "12",
         "created_at": "2026-12-27 09:00:02",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1572413,6 +1572429,10 @@
             {
                 "hour": 32.0,
                 "karma": 456
+            },
+            {
+                "hour": 33.0,
+                "karma": 454
             }
         ],
         "images": {
@@ -1572430,7 +1572450,7 @@
         "title_english": "Spirit Circle",
         "episode": "6",
         "created_at": "2026-12-27 10:00:03",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1572555,6 +1572575,10 @@
             {
                 "hour": 31.0,
                 "karma": 199
+            },
+            {
+                "hour": 32.0,
+                "karma": 204
             }
         ],
         "images": {
@@ -1572572,7 +1572596,7 @@
         "title_english": "Spirit Circle",
         "episode": "5",
         "created_at": "2026-12-27 10:00:03",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1572697,6 +1572721,10 @@
             {
                 "hour": 31.0,
                 "karma": 202
+            },
+            {
+                "hour": 32.0,
+                "karma": 205
             }
         ],
         "images": {
@@ -1572714,7 +1572742,7 @@
         "title_english": "Spirit Circle",
         "episode": "4",
         "created_at": "2026-12-27 10:00:03",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1572839,6 +1572867,10 @@
             {
                 "hour": 31.0,
                 "karma": 198
+            },
+            {
+                "hour": 32.0,
+                "karma": 197
             }
         ],
         "images": {
@@ -1572856,7 +1572888,7 @@
         "title_english": "Spirit Circle",
         "episode": "3",
         "created_at": "2026-12-27 10:00:03",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1572981,6 +1573013,10 @@
             {
                 "hour": 31.0,
                 "karma": 205
+            },
+            {
+                "hour": 32.0,
+                "karma": 206
             }
         ],
         "images": {
@@ -1572998,7 +1573034,7 @@
         "title_english": "Spirit Circle",
         "episode": "2",
         "created_at": "2026-12-27 10:00:03",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1573123,6 +1573159,10 @@
             {
                 "hour": 31.0,
                 "karma": 241
+            },
+            {
+                "hour": 32.0,
+                "karma": 237
             }
         ],
         "images": {
@@ -1573140,7 +1573180,7 @@
         "title_english": "Spirit Circle",
         "episode": "1",
         "created_at": "2026-12-27 10:00:03",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1573265,6 +1573305,10 @@
             {
                 "hour": 31.0,
                 "karma": 597
+            },
+            {
+                "hour": 32.0,
+                "karma": 605
             }
         ],
         "images": {
@@ -1573282,7 +1573326,7 @@
         "title_english": "Ace of Diamond Act II Season 2 Part 2",
         "episode": "25",
         "created_at": "2026-12-27 10:00:03",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1573407,6 +1573451,10 @@
             {
                 "hour": 31.0,
                 "karma": 54
+            },
+            {
+                "hour": 32.0,
+                "karma": 54
             }
         ],
         "images": {
@@ -1573424,7 +1573472,7 @@
         "title_english": "Spirit Circle",
         "episode": "7",
         "created_at": "2026-12-27 11:00:03",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 2.0,
@@ -1573545,6 +1573593,10 @@
             {
                 "hour": 31.0,
                 "karma": 250
+            },
+            {
+                "hour": 32.0,
+                "karma": 252
             }
         ],
         "images": {
@@ -1573562,7 +1573614,7 @@
         "title_english": "",
         "episode": "13",
         "created_at": "2026-12-27 13:00:02",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1573675,6 +1573727,10 @@
             {
                 "hour": 28.0,
                 "karma": 21
+            },
+            {
+                "hour": 29.0,
+                "karma": 22
             }
         ],
         "images": {
@@ -1573692,7 +1573748,7 @@
         "title_english": "Full Clearing Another World under a Goddess with Zero Believers",
         "episode": "12",
         "created_at": "2026-12-27 15:00:02",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1573797,6 +1573853,10 @@
             {
                 "hour": 25.0,
                 "karma": 257
+            },
+            {
+                "hour": 26.0,
+                "karma": 261
             }
         ],
         "images": {
@@ -1573814,7 +1573874,7 @@
         "title_english": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
         "episode": "13",
         "created_at": "2026-12-27 15:00:02",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1573919,6 +1573979,10 @@
             {
                 "hour": 26.0,
                 "karma": 418
+            },
+            {
+                "hour": 27.0,
+                "karma": 415
             }
         ],
         "images": {
@@ -1573936,7 +1574000,7 @@
         "title_english": "Hotel Inhumans Season 2",
         "episode": "13",
         "created_at": "2026-12-27 17:00:03",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1574033,6 +1574097,10 @@
             {
                 "hour": 24.0,
                 "karma": 48
+            },
+            {
+                "hour": 25.0,
+                "karma": 50
             }
         ],
         "images": {
@@ -1574050,7 +1574118,7 @@
         "title_english": "Dragon Ball Super: Beerus",
         "episode": "12",
         "created_at": "2026-12-27 17:00:03",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1574147,6 +1574215,10 @@
             {
                 "hour": 24.0,
                 "karma": 103
+            },
+            {
+                "hour": 25.0,
+                "karma": 106
             }
         ],
         "images": {
@@ -1574164,7 +1574236,7 @@
         "title_english": "Psyren",
         "episode": "10",
         "created_at": "2026-12-28 15:00:02",
-        "updated_at": "2026-12-28 16:00:03",
+        "updated_at": "2026-12-28 17:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1574173,6 +1574245,10 @@
             {
                 "hour": 1.0,
                 "karma": 36
+            },
+            {
+                "hour": 2.0,
+                "karma": 54
             }
         ],
         "images": {
