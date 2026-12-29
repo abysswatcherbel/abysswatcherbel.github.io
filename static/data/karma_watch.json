@@ -1575328,7 +1575328,7 @@
         "title_english": "Psyren",
         "episode": "10",
         "created_at": "2026-12-28 15:00:02",
-        "updated_at": "2026-12-29 19:00:02",
+        "updated_at": "2026-12-29 20:00:03",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1575445,6 +1575445,10 @@
             {
                 "hour": 28.0,
                 "karma": 156
+            },
+            {
+                "hour": 29.0,
+                "karma": 158
             }
         ],
         "images": {
@@ -1575462,7 +1575466,7 @@
         "title_english": "",
         "episode": "12",
         "created_at": "2026-12-29 15:00:02",
-        "updated_at": "2026-12-29 19:00:02",
+        "updated_at": "2026-12-29 20:00:03",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1575483,6 +1575487,10 @@
             {
                 "hour": 4.0,
                 "karma": 0
+            },
+            {
+                "hour": 5.0,
+                "karma": 0
             }
         ],
         "images": {
@@ -1575500,11 +1575508,15 @@
         "title_english": "Welsh & Shedar",
         "episode": "9",
         "created_at": "2026-12-29 19:00:02",
-        "updated_at": "2026-12-29 19:00:02",
+        "updated_at": "2026-12-29 20:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
                 "karma": 3
+            },
+            {
+                "hour": 2.0,
+                "karma": 6
             }
         ],
         "images": {
@@ -1575522,11 +1575534,15 @@
         "title_english": "Welsh & Shedar",
         "episode": "8",
         "created_at": "2026-12-29 19:00:02",
-        "updated_at": "2026-12-29 19:00:02",
+        "updated_at": "2026-12-29 20:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
                 "karma": 3
+            },
+            {
+                "hour": 2.0,
+                "karma": 5
             }
         ],
         "images": {
