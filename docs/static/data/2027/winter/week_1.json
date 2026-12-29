@@ -257,6 +257,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1706/154944l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1706/154944.jpg"
+    },
+    "title": "Meitantei Precure!",
+    "title_english": "",
+    "num_episodes": 0,
+    "score": 7.68,
+    "streams": [
+      {
+        "name": "Crunchyroll",
+        "url": "https://www.crunchyroll.com/series/GT00369409/star-detective-precure"
+      }
+    ],
+    "episode": "47",
+    "karma": 33,
+    "comments": 20,
+    "week_id": 1,
+    "studio": [
+      "Toei Animation"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yug2as/star_detective_precure_meitantei_precure_episode/",
+    "mal_id": 63042,
+    "current_rank": 10,
+    "karma_change": 13,
+    "rank_change": 50,
+    "season": "winter"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1751/160122l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1751/160122.jpg"
     },
@@ -279,9 +308,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yu5bd6/horror_collector_kyoufu_collector_episode_12/",
     "mal_id": 63053,
-    "current_rank": 10,
+    "current_rank": 11,
     "karma_change": -2,
-    "rank_change": 51,
+    "rank_change": 50,
     "season": "winter"
   },
   {
@@ -308,9 +337,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytnvww/ghost_meets_gal_episode_14_discussion_final/",
     "mal_id": 64718,
-    "current_rank": 11,
+    "current_rank": 12,
     "karma_change": 1,
-    "rank_change": 57,
+    "rank_change": 56,
     "season": "winter"
   },
   {
@@ -337,7 +366,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt4x7a/beyblade_x_episode_145_discussion/",
     "mal_id": 56566,
-    "current_rank": 12,
+    "current_rank": 13,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
@@ -374,9 +403,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytpd3s/rilakkuma_episode_38_discussion/",
     "mal_id": 60153,
-    "current_rank": 13,
+    "current_rank": 14,
     "karma_change": -1,
-    "rank_change": 56,
+    "rank_change": 55,
     "season": "winter"
   }
 ]
