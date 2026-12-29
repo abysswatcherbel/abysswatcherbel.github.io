@@ -113,6 +113,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1889/160053l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1889/160053.jpg"
+    },
+    "title": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
+    "title_english": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+    "num_episodes": 0,
+    "score": 6.76,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+      "logo": null
+    },
+    "episode": "13",
+    "karma": 459,
+    "comments": 265,
+    "week_id": 1,
+    "studio": [
+      "Studio A-CAT"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yut3ci/reborn_as_a_space_mercenary_i_woke_up_piloting/",
+    "mal_id": 60948,
+    "current_rank": 5,
+    "karma_change": 122,
+    "rank_change": 9,
+    "season": "winter"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1531/159988l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1531/159988.jpg"
     },
@@ -135,9 +164,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytd2kc/a_certain_dark_item_toaru_anbu_no_item_episode_11/",
     "mal_id": 61014,
-    "current_rank": 5,
+    "current_rank": 6,
     "karma_change": 56,
-    "rank_change": 10,
+    "rank_change": 9,
     "season": "winter"
   },
   {
@@ -160,9 +189,38 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yuo370/spirit_circle_episode_7_discussion/",
     "mal_id": 65323,
-    "current_rank": 6,
+    "current_rank": 7,
     "karma_change": 0,
     "rank_change": "returning",
+    "season": "winter"
+  },
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1016/159863l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1016/159863.jpg"
+    },
+    "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+    "title_english": "Full Clearing Another World under a Goddess with Zero Believers",
+    "num_episodes": 0,
+    "score": 6.51,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00383992/full-clearing-another-world-under-a-goddess-with-zero-believers",
+      "logo": null
+    },
+    "episode": "12",
+    "karma": 271,
+    "comments": 165,
+    "week_id": 1,
+    "studio": [
+      "HORNETS"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yutqec/full_clearing_another_world_under_a_goddess_with/",
+    "mal_id": 63292,
+    "current_rank": 8,
+    "karma_change": 78,
+    "rank_change": 13,
     "season": "winter"
   },
   {
@@ -185,7 +243,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yuo2n5/spirit_circle_episode_2_discussion/",
     "mal_id": 65323,
-    "current_rank": 7,
+    "current_rank": 9,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
@@ -214,9 +272,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytciq8/firefly_wedding_hotaru_no_yomeiri_episode_12/",
     "mal_id": 63293,
-    "current_rank": 8,
+    "current_rank": 10,
     "karma_change": 13,
-    "rank_change": 10,
+    "rank_change": 8,
     "season": "winter"
   },
   {
@@ -243,9 +301,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yu2bjd/im_looking_for_a_zombie_zombie_sagashitemasu/",
     "mal_id": 62524,
-    "current_rank": 9,
+    "current_rank": 11,
     "karma_change": 53,
-    "rank_change": 19,
+    "rank_change": 17,
     "season": "winter"
   },
   {
@@ -272,9 +330,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yuniuq/mission_yozakura_family_season_2_part_2/",
     "mal_id": 64503,
-    "current_rank": 10,
+    "current_rank": 12,
     "karma_change": 45,
-    "rank_change": 30,
+    "rank_change": 28,
     "season": "winter"
   },
   {
@@ -301,9 +359,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yu2eh9/the_seven_knights_of_the_marronnier_kingdom/",
     "mal_id": 64326,
-    "current_rank": 11,
+    "current_rank": 13,
     "karma_change": 4,
-    "rank_change": 30,
+    "rank_change": 28,
     "season": "winter"
   },
   {
@@ -330,9 +388,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytf7gd/tokyo_revengers_war_of_the_three_titans_arc_tokyo/",
     "mal_id": 59088,
-    "current_rank": 12,
+    "current_rank": 14,
     "karma_change": 7,
-    "rank_change": 33,
+    "rank_change": 31,
     "season": "winter"
   },
   {
@@ -359,9 +417,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yunzsk/ace_of_the_diamond_act_ii_season_2_part_2_diamond/",
     "mal_id": 64505,
-    "current_rank": 13,
+    "current_rank": 15,
     "karma_change": 9,
-    "rank_change": 35,
+    "rank_change": 33,
     "season": "winter"
   },
   {
@@ -388,9 +446,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytwpxn/the_vermilion_mask_shuiro_no_kamen_episode_12/",
     "mal_id": 61999,
-    "current_rank": 14,
+    "current_rank": 16,
     "karma_change": 11,
-    "rank_change": 39,
+    "rank_change": 37,
     "season": "winter"
   },
   {
@@ -412,9 +470,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt9hj4/devils_crest_demons_crest_episode_9_discussion/",
     "mal_id": 63045,
-    "current_rank": 15,
+    "current_rank": 17,
     "karma_change": -15,
-    "rank_change": 32,
+    "rank_change": 30,
     "season": "winter"
   },
   {
@@ -441,9 +499,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yug2as/star_detective_precure_meitantei_precure_episode/",
     "mal_id": 63042,
-    "current_rank": 16,
+    "current_rank": 18,
     "karma_change": 13,
-    "rank_change": 44,
+    "rank_change": 42,
     "season": "winter"
   },
   {
@@ -470,9 +528,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yuqx4i/umayuru_full_gate_episode_13_discussion/",
     "mal_id": 64867,
-    "current_rank": 17,
+    "current_rank": 19,
     "karma_change": -1,
-    "rank_change": 40,
+    "rank_change": 38,
     "season": "winter"
   },
   {
@@ -499,9 +557,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yu5bd6/horror_collector_kyoufu_collector_episode_12/",
     "mal_id": 63053,
-    "current_rank": 18,
+    "current_rank": 20,
     "karma_change": -2,
-    "rank_change": 43,
+    "rank_change": 41,
     "season": "winter"
   },
   {
@@ -528,9 +586,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytnvww/ghost_meets_gal_episode_14_discussion_final/",
     "mal_id": 64718,
-    "current_rank": 19,
+    "current_rank": 21,
     "karma_change": 1,
-    "rank_change": 49,
+    "rank_change": 47,
     "season": "winter"
   },
   {
@@ -557,7 +615,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt4x7a/beyblade_x_episode_145_discussion/",
     "mal_id": 56566,
-    "current_rank": 20,
+    "current_rank": 22,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
@@ -594,9 +652,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytpd3s/rilakkuma_episode_38_discussion/",
     "mal_id": 60153,
-    "current_rank": 21,
+    "current_rank": 23,
     "karma_change": -1,
-    "rank_change": 48,
+    "rank_change": 46,
     "season": "winter"
   }
 ]
