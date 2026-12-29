@@ -1574908,7 +1574908,7 @@
         "title_english": "Hotel Inhumans Season 2",
         "episode": "13",
         "created_at": "2026-12-27 17:00:03",
-        "updated_at": "2026-12-29 15:00:02",
+        "updated_at": "2026-12-29 16:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575097,6 +1575097,10 @@
             {
                 "hour": 47.0,
                 "karma": 54
+            },
+            {
+                "hour": 48.0,
+                "karma": 52
             }
         ],
         "images": {
@@ -1575114,7 +1575118,7 @@
         "title_english": "Dragon Ball Super: Beerus",
         "episode": "12",
         "created_at": "2026-12-27 17:00:03",
-        "updated_at": "2026-12-29 15:00:02",
+        "updated_at": "2026-12-29 16:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575303,6 +1575307,10 @@
             {
                 "hour": 47.0,
                 "karma": 119
+            },
+            {
+                "hour": 48.0,
+                "karma": 121
             }
         ],
         "images": {
@@ -1575320,7 +1575328,7 @@
         "title_english": "Psyren",
         "episode": "10",
         "created_at": "2026-12-28 15:00:02",
-        "updated_at": "2026-12-29 15:00:02",
+        "updated_at": "2026-12-29 16:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1575421,6 +1575429,10 @@
             {
                 "hour": 24.0,
                 "karma": 156
+            },
+            {
+                "hour": 25.0,
+                "karma": 156
             }
         ],
         "images": {
@@ -1575438,11 +1575450,15 @@
         "title_english": "",
         "episode": "12",
         "created_at": "2026-12-29 15:00:02",
-        "updated_at": "2026-12-29 15:00:02",
+        "updated_at": "2026-12-29 16:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
                 "karma": 1
+            },
+            {
+                "hour": 1.0,
+                "karma": 0
             }
         ],
         "images": {
