@@ -1575328,7 +1575328,7 @@
         "title_english": "Psyren",
         "episode": "10",
         "created_at": "2026-12-28 15:00:02",
-        "updated_at": "2026-12-30 03:00:02",
+        "updated_at": "2026-12-30 04:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1575477,6 +1575477,10 @@
             {
                 "hour": 36.0,
                 "karma": 160
+            },
+            {
+                "hour": 37.0,
+                "karma": 162
             }
         ],
         "images": {
@@ -1575494,7 +1575498,7 @@
         "title_english": "",
         "episode": "12",
         "created_at": "2026-12-29 15:00:02",
-        "updated_at": "2026-12-30 03:00:02",
+        "updated_at": "2026-12-30 04:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1575547,6 +1575551,10 @@
             {
                 "hour": 12.0,
                 "karma": 2
+            },
+            {
+                "hour": 13.0,
+                "karma": 2
             }
         ],
         "images": {
@@ -1575564,7 +1575572,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "9",
         "created_at": "2026-12-29 19:00:02",
-        "updated_at": "2026-12-30 03:00:02",
+        "updated_at": "2026-12-30 04:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575600,6 +1575608,10 @@
             },
             {
                 "hour": 9.0,
+                "karma": 7
+            },
+            {
+                "hour": 10.0,
                 "karma": 7
             }
         ],
@@ -1575618,7 +1575630,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "8",
         "created_at": "2026-12-29 19:00:02",
-        "updated_at": "2026-12-30 03:00:02",
+        "updated_at": "2026-12-30 04:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575655,6 +1575667,10 @@
             {
                 "hour": 9.0,
                 "karma": 8
+            },
+            {
+                "hour": 10.0,
+                "karma": 7
             }
         ],
         "images": {
