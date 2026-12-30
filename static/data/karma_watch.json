@@ -1575328,7 +1575328,7 @@
         "title_english": "Psyren",
         "episode": "10",
         "created_at": "2026-12-28 15:00:02",
-        "updated_at": "2026-12-30 12:00:03",
+        "updated_at": "2026-12-30 13:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1575513,6 +1575513,10 @@
             {
                 "hour": 45.0,
                 "karma": 167
+            },
+            {
+                "hour": 46.0,
+                "karma": 165
             }
         ],
         "images": {
@@ -1575530,7 +1575534,7 @@
         "title_english": "",
         "episode": "12",
         "created_at": "2026-12-29 15:00:02",
-        "updated_at": "2026-12-30 12:00:03",
+        "updated_at": "2026-12-30 13:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1575619,6 +1575623,10 @@
             {
                 "hour": 21.0,
                 "karma": 2
+            },
+            {
+                "hour": 22.0,
+                "karma": 2
             }
         ],
         "images": {
@@ -1575636,7 +1575644,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "9",
         "created_at": "2026-12-29 19:00:02",
-        "updated_at": "2026-12-30 12:00:03",
+        "updated_at": "2026-12-30 13:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575709,6 +1575717,10 @@
             {
                 "hour": 18.0,
                 "karma": 3
+            },
+            {
+                "hour": 19.0,
+                "karma": 4
             }
         ],
         "images": {
@@ -1575726,7 +1575738,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "8",
         "created_at": "2026-12-29 19:00:02",
-        "updated_at": "2026-12-30 12:00:03",
+        "updated_at": "2026-12-30 13:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575799,6 +1575811,10 @@
             {
                 "hour": 18.0,
                 "karma": 7
+            },
+            {
+                "hour": 19.0,
+                "karma": 5
             }
         ],
         "images": {
@@ -1575816,7 +1575832,7 @@
         "title_english": "",
         "episode": "2",
         "created_at": "2026-12-30 09:00:03",
-        "updated_at": "2026-12-30 12:00:03",
+        "updated_at": "2026-12-30 13:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575832,6 +1575848,10 @@
             },
             {
                 "hour": 4.0,
+                "karma": 0
+            },
+            {
+                "hour": 5.0,
                 "karma": 0
             }
         ],
