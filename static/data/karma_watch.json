@@ -1575538,7 +1575538,7 @@
         "title_english": "",
         "episode": "12",
         "created_at": "2026-12-29 15:00:02",
-        "updated_at": "2026-12-30 17:00:02",
+        "updated_at": "2026-12-30 18:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1575647,6 +1575647,10 @@
             {
                 "hour": 26.0,
                 "karma": 0
+            },
+            {
+                "hour": 27.0,
+                "karma": 1
             }
         ],
         "images": {
@@ -1575664,7 +1575668,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "9",
         "created_at": "2026-12-29 19:00:02",
-        "updated_at": "2026-12-30 17:00:02",
+        "updated_at": "2026-12-30 18:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575757,6 +1575761,10 @@
             {
                 "hour": 23.0,
                 "karma": 4
+            },
+            {
+                "hour": 24.0,
+                "karma": 3
             }
         ],
         "images": {
@@ -1575774,7 +1575782,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "8",
         "created_at": "2026-12-29 19:00:02",
-        "updated_at": "2026-12-30 17:00:02",
+        "updated_at": "2026-12-30 18:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575867,6 +1575875,10 @@
             {
                 "hour": 23.0,
                 "karma": 4
+            },
+            {
+                "hour": 24.0,
+                "karma": 4
             }
         ],
         "images": {
@@ -1575884,7 +1575896,7 @@
         "title_english": "",
         "episode": "2",
         "created_at": "2026-12-30 09:00:03",
-        "updated_at": "2026-12-30 17:00:02",
+        "updated_at": "2026-12-30 18:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575921,6 +1575933,10 @@
             {
                 "hour": 9.0,
                 "karma": 3
+            },
+            {
+                "hour": 10.0,
+                "karma": 6
             }
         ],
         "images": {
@@ -1575938,7 +1575954,7 @@
         "title_english": "",
         "episode": "3",
         "created_at": "2026-12-30 14:00:03",
-        "updated_at": "2026-12-30 17:00:02",
+        "updated_at": "2026-12-30 18:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1575954,6 +1575970,10 @@
             },
             {
                 "hour": 3.0,
+                "karma": 2
+            },
+            {
+                "hour": 4.0,
                 "karma": 2
             }
         ],
@@ -1575972,16 +1575992,42 @@
         "title_english": "",
         "episode": "98",
         "created_at": "2026-12-30 17:00:02",
-        "updated_at": "2026-12-30 17:00:02",
+        "updated_at": "2026-12-30 18:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
                 "karma": 2
+            },
+            {
+                "hour": 2.0,
+                "karma": 6
             }
         ],
         "images": {
             "large": "https://myanimelist.net/images/anime/1635/156342l.jpg",
             "medium": "https://myanimelist.net/images/anime/1635/156342.jpg"
+        }
+    },
+    {
+        "mal_id": 62978,
+        "reddit_id": "1yxdsgx",
+        "week_id": 1,
+        "season": "winter",
+        "year": 2027,
+        "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+        "title_english": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+        "episode": "1",
+        "created_at": "2026-12-30 18:00:02",
+        "updated_at": "2026-12-30 18:00:02",
+        "hourly_karma": [
+            {
+                "hour": 2.0,
+                "karma": 64
+            }
+        ],
+        "images": {
+            "large": "https://cdn.myanimelist.net/images/anime/1811/162268l.jpg",
+            "medium": "https://cdn.myanimelist.net/images/anime/1811/162268.jpg"
         }
     }
 ]
