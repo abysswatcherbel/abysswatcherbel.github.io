@@ -1575328,7 +1575328,7 @@
         "title_english": "Psyren",
         "episode": "10",
         "created_at": "2026-12-28 15:00:02",
-        "updated_at": "2026-12-30 13:00:02",
+        "updated_at": "2026-12-30 14:00:03",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1575517,6 +1575517,10 @@
             {
                 "hour": 46.0,
                 "karma": 165
+            },
+            {
+                "hour": 47.0,
+                "karma": 166
             }
         ],
         "images": {
@@ -1575534,7 +1575538,7 @@
         "title_english": "",
         "episode": "12",
         "created_at": "2026-12-29 15:00:02",
-        "updated_at": "2026-12-30 13:00:02",
+        "updated_at": "2026-12-30 14:00:03",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1575627,6 +1575631,10 @@
             {
                 "hour": 22.0,
                 "karma": 2
+            },
+            {
+                "hour": 23.0,
+                "karma": 2
             }
         ],
         "images": {
@@ -1575644,7 +1575652,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "9",
         "created_at": "2026-12-29 19:00:02",
-        "updated_at": "2026-12-30 13:00:02",
+        "updated_at": "2026-12-30 14:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575721,6 +1575729,10 @@
             {
                 "hour": 19.0,
                 "karma": 4
+            },
+            {
+                "hour": 20.0,
+                "karma": 7
             }
         ],
         "images": {
@@ -1575738,7 +1575750,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "8",
         "created_at": "2026-12-29 19:00:02",
-        "updated_at": "2026-12-30 13:00:02",
+        "updated_at": "2026-12-30 14:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575815,6 +1575827,10 @@
             {
                 "hour": 19.0,
                 "karma": 5
+            },
+            {
+                "hour": 20.0,
+                "karma": 6
             }
         ],
         "images": {
@@ -1575832,7 +1575848,7 @@
         "title_english": "",
         "episode": "2",
         "created_at": "2026-12-30 09:00:03",
-        "updated_at": "2026-12-30 13:00:02",
+        "updated_at": "2026-12-30 14:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575853,11 +1575869,37 @@
             {
                 "hour": 5.0,
                 "karma": 0
+            },
+            {
+                "hour": 6.0,
+                "karma": 0
             }
         ],
         "images": {
             "large": "https://cdn.myanimelist.net/images/anime/1700/160746l.jpg",
             "medium": "https://cdn.myanimelist.net/images/anime/1700/160746.jpg"
+        }
+    },
+    {
+        "mal_id": 65422,
+        "reddit_id": "1yxacyk",
+        "week_id": 1,
+        "season": "winter",
+        "year": 2027,
+        "title": "",
+        "title_english": "",
+        "episode": "3",
+        "created_at": "2026-12-30 14:00:03",
+        "updated_at": "2026-12-30 14:00:03",
+        "hourly_karma": [
+            {
+                "hour": 0.0,
+                "karma": 3
+            }
+        ],
+        "images": {
+            "large": "https://cdn.myanimelist.net/images/anime/1565/161005l.jpg",
+            "medium": "https://cdn.myanimelist.net/images/anime/1565/161005.jpg"
         }
     }
 ]
