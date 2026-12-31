@@ -652,6 +652,54 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1360/160091l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1360/160091.jpg"
+    },
+    "title": "Aoki Denshou Welsh & Shedar",
+    "title_english": "Welsh & Shedar",
+    "num_episodes": 0,
+    "score": 6.25,
+    "streams": null,
+    "episode": "9",
+    "karma": 9,
+    "comments": 0,
+    "week_id": 1,
+    "studio": [
+      "Studio Massket"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1ywn6bs/welsh_shedar_aoki_denshou_welsh_shedar_episode_9/",
+    "mal_id": 65009,
+    "current_rank": 24,
+    "karma_change": 0,
+    "rank_change": "returning",
+    "season": "winter"
+  },
+  {
+    "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1360/160091l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1360/160091.jpg"
+    },
+    "title": "Aoki Denshou Welsh & Shedar",
+    "title_english": "Welsh & Shedar",
+    "num_episodes": 0,
+    "score": 6.25,
+    "streams": null,
+    "episode": "8",
+    "karma": 7,
+    "comments": 0,
+    "week_id": 1,
+    "studio": [
+      "Studio Massket"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1ywn4ic/welsh_shedar_aoki_denshou_welsh_shedar_episode_8/",
+    "mal_id": 65009,
+    "current_rank": 25,
+    "karma_change": 0,
+    "rank_change": "returning",
+    "season": "winter"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1135/159762l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1135/159762.jpg"
     },
@@ -674,9 +722,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ywhgs8/battle_spirits_re_zekkai_no_ku_episode_12/",
     "mal_id": 63818,
-    "current_rank": 24,
+    "current_rank": 26,
     "karma_change": -2,
-    "rank_change": 43,
+    "rank_change": 41,
     "season": "winter"
   },
   {
@@ -703,9 +751,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytnvww/ghost_meets_gal_episode_14_discussion_final/",
     "mal_id": 64718,
-    "current_rank": 25,
+    "current_rank": 27,
     "karma_change": 1,
-    "rank_change": 43,
+    "rank_change": 41,
     "season": "winter"
   },
   {
@@ -732,7 +780,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt4x7a/beyblade_x_episode_145_discussion/",
     "mal_id": 56566,
-    "current_rank": 26,
+    "current_rank": 28,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
@@ -769,9 +817,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytpd3s/rilakkuma_episode_38_discussion/",
     "mal_id": 60153,
-    "current_rank": 27,
+    "current_rank": 29,
     "karma_change": -1,
-    "rank_change": 42,
+    "rank_change": 40,
     "season": "winter"
   }
 ]
