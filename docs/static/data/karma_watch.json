@@ -1575748,7 +1575748,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "9",
         "created_at": "2026-12-29 19:00:02",
-        "updated_at": "2026-12-31 15:00:03",
+        "updated_at": "2026-12-31 16:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575929,6 +1575929,10 @@
             {
                 "hour": 45.0,
                 "karma": 8
+            },
+            {
+                "hour": 46.0,
+                "karma": 6
             }
         ],
         "images": {
@@ -1575946,7 +1575950,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "8",
         "created_at": "2026-12-29 19:00:02",
-        "updated_at": "2026-12-31 15:00:03",
+        "updated_at": "2026-12-31 16:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1576126,6 +1576130,10 @@
             },
             {
                 "hour": 45.0,
+                "karma": 8
+            },
+            {
+                "hour": 46.0,
                 "karma": 8
             }
         ],
@@ -1576144,7 +1576152,7 @@
         "title_english": "",
         "episode": "2",
         "created_at": "2026-12-30 09:00:03",
-        "updated_at": "2026-12-31 15:00:03",
+        "updated_at": "2026-12-31 16:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1576269,6 +1576277,10 @@
             {
                 "hour": 31.0,
                 "karma": 18
+            },
+            {
+                "hour": 32.0,
+                "karma": 20
             }
         ],
         "images": {
@@ -1576286,7 +1576298,7 @@
         "title_english": "",
         "episode": "3",
         "created_at": "2026-12-30 14:00:03",
-        "updated_at": "2026-12-31 15:00:03",
+        "updated_at": "2026-12-31 16:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1576391,6 +1576403,10 @@
             {
                 "hour": 25.0,
                 "karma": 4
+            },
+            {
+                "hour": 26.0,
+                "karma": 5
             }
         ],
         "images": {
@@ -1576408,7 +1576424,7 @@
         "title_english": "",
         "episode": "98",
         "created_at": "2026-12-30 17:00:02",
-        "updated_at": "2026-12-31 15:00:03",
+        "updated_at": "2026-12-31 16:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1576501,6 +1576517,10 @@
             {
                 "hour": 23.0,
                 "karma": 12
+            },
+            {
+                "hour": 24.0,
+                "karma": 10
             }
         ],
         "images": {
@@ -1576518,7 +1576538,7 @@
         "title_english": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
         "episode": "1",
         "created_at": "2026-12-30 18:00:02",
-        "updated_at": "2026-12-31 15:00:03",
+        "updated_at": "2026-12-31 16:00:02",
         "hourly_karma": [
             {
                 "hour": 2.0,
@@ -1576607,6 +1576627,10 @@
             {
                 "hour": 23.0,
                 "karma": 267
+            },
+            {
+                "hour": 24.0,
+                "karma": 271
             }
         ],
         "images": {
@@ -1576624,7 +1576648,7 @@
         "title_english": "The Detective Is Already Dead Season 2",
         "episode": "13",
         "created_at": "2026-12-30 20:00:03",
-        "updated_at": "2026-12-31 15:00:03",
+        "updated_at": "2026-12-31 16:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1576705,6 +1576729,10 @@
             {
                 "hour": 20.0,
                 "karma": 47
+            },
+            {
+                "hour": 21.0,
+                "karma": 48
             }
         ],
         "images": {
@@ -1576722,16 +1576750,64 @@
         "title_english": "",
         "episode": "1",
         "created_at": "2026-12-31 15:00:03",
-        "updated_at": "2026-12-31 15:00:03",
+        "updated_at": "2026-12-31 16:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
                 "karma": 29
+            },
+            {
+                "hour": 1.0,
+                "karma": 117
             }
         ],
         "images": {
             "large": "https://cdn.myanimelist.net/images/anime/1484/161413l.jpg",
             "medium": "https://cdn.myanimelist.net/images/anime/1484/161413.jpg"
+        }
+    },
+    {
+        "mal_id": 61968,
+        "reddit_id": "1yy5pn5",
+        "week_id": 1,
+        "season": "winter",
+        "year": 2027,
+        "title": "",
+        "title_english": "",
+        "episode": "2",
+        "created_at": "2026-12-31 16:00:02",
+        "updated_at": "2026-12-31 16:00:02",
+        "hourly_karma": [
+            {
+                "hour": 1.0,
+                "karma": 70
+            }
+        ],
+        "images": {
+            "large": "https://cdn.myanimelist.net/images/anime/1484/161413l.jpg",
+            "medium": "https://cdn.myanimelist.net/images/anime/1484/161413.jpg"
+        }
+    },
+    {
+        "mal_id": 64467,
+        "reddit_id": "1yy5ctd",
+        "week_id": 1,
+        "season": "winter",
+        "year": 2027,
+        "title": "The Fledgling Demon Lord's Starter Shop",
+        "title_english": "The Fledgling Demon Lord's Starter Shop",
+        "episode": "1",
+        "created_at": "2026-12-31 16:00:02",
+        "updated_at": "2026-12-31 16:00:02",
+        "hourly_karma": [
+            {
+                "hour": 1.0,
+                "karma": 34
+            }
+        ],
+        "images": {
+            "large": "https://cdn.myanimelist.net/images/anime/1613/162436l.jpg",
+            "medium": "https://cdn.myanimelist.net/images/anime/1613/162436.jpg"
         }
     }
 ]
