@@ -1575538,7 +1575538,7 @@
         "title_english": "",
         "episode": "12",
         "created_at": "2026-12-29 15:00:02",
-        "updated_at": "2026-12-31 10:00:02",
+        "updated_at": "2026-12-31 11:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1575715,6 +1575715,10 @@
             {
                 "hour": 43.0,
                 "karma": 3
+            },
+            {
+                "hour": 44.0,
+                "karma": 4
             }
         ],
         "images": {
@@ -1575732,7 +1575736,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "9",
         "created_at": "2026-12-29 19:00:02",
-        "updated_at": "2026-12-31 10:00:02",
+        "updated_at": "2026-12-31 11:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1575893,6 +1575897,10 @@
             {
                 "hour": 40.0,
                 "karma": 6
+            },
+            {
+                "hour": 41.0,
+                "karma": 9
             }
         ],
         "images": {
@@ -1575910,7 +1575918,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "8",
         "created_at": "2026-12-29 19:00:02",
-        "updated_at": "2026-12-31 10:00:02",
+        "updated_at": "2026-12-31 11:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1576071,6 +1576079,10 @@
             {
                 "hour": 40.0,
                 "karma": 8
+            },
+            {
+                "hour": 41.0,
+                "karma": 7
             }
         ],
         "images": {
@@ -1576088,7 +1576100,7 @@
         "title_english": "",
         "episode": "2",
         "created_at": "2026-12-30 09:00:03",
-        "updated_at": "2026-12-31 10:00:02",
+        "updated_at": "2026-12-31 11:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1576193,6 +1576205,10 @@
             {
                 "hour": 26.0,
                 "karma": 16
+            },
+            {
+                "hour": 27.0,
+                "karma": 16
             }
         ],
         "images": {
@@ -1576210,7 +1576226,7 @@
         "title_english": "",
         "episode": "3",
         "created_at": "2026-12-30 14:00:03",
-        "updated_at": "2026-12-31 10:00:02",
+        "updated_at": "2026-12-31 11:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1576295,6 +1576311,10 @@
             {
                 "hour": 20.0,
                 "karma": 5
+            },
+            {
+                "hour": 21.0,
+                "karma": 5
             }
         ],
         "images": {
@@ -1576312,7 +1576332,7 @@
         "title_english": "",
         "episode": "98",
         "created_at": "2026-12-30 17:00:02",
-        "updated_at": "2026-12-31 10:00:02",
+        "updated_at": "2026-12-31 11:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1576385,6 +1576405,10 @@
             {
                 "hour": 18.0,
                 "karma": 9
+            },
+            {
+                "hour": 19.0,
+                "karma": 10
             }
         ],
         "images": {
@@ -1576402,7 +1576426,7 @@
         "title_english": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
         "episode": "1",
         "created_at": "2026-12-30 18:00:02",
-        "updated_at": "2026-12-31 10:00:02",
+        "updated_at": "2026-12-31 11:00:02",
         "hourly_karma": [
             {
                 "hour": 2.0,
@@ -1576471,6 +1576495,10 @@
             {
                 "hour": 18.0,
                 "karma": 247
+            },
+            {
+                "hour": 19.0,
+                "karma": 252
             }
         ],
         "images": {
@@ -1576488,7 +1576516,7 @@
         "title_english": "The Detective Is Already Dead Season 2",
         "episode": "13",
         "created_at": "2026-12-30 20:00:03",
-        "updated_at": "2026-12-31 10:00:02",
+        "updated_at": "2026-12-31 11:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1576549,6 +1576577,10 @@
             {
                 "hour": 15.0,
                 "karma": 51
+            },
+            {
+                "hour": 16.0,
+                "karma": 50
             }
         ],
         "images": {
