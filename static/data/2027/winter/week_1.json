@@ -652,6 +652,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1135/159762l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1135/159762.jpg"
+    },
+    "title": "Battle Spirits [Re]: Zekkai no Kuu",
+    "title_english": "",
+    "num_episodes": 0,
+    "score": 5.43,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00385703/battle-spirits-re-zekkai-no-ku",
+      "logo": null
+    },
+    "episode": "12",
+    "karma": 3,
+    "comments": 7,
+    "week_id": 1,
+    "studio": [
+      "Bandai Namco Pictures"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1ywhgs8/battle_spirits_re_zekkai_no_ku_episode_12/",
+    "mal_id": 63818,
+    "current_rank": 24,
+    "karma_change": -2,
+    "rank_change": 43,
+    "season": "winter"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1800/159261l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1800/159261.jpg"
     },
@@ -674,9 +703,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytnvww/ghost_meets_gal_episode_14_discussion_final/",
     "mal_id": 64718,
-    "current_rank": 24,
+    "current_rank": 25,
     "karma_change": 1,
-    "rank_change": 44,
+    "rank_change": 43,
     "season": "winter"
   },
   {
@@ -703,7 +732,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt4x7a/beyblade_x_episode_145_discussion/",
     "mal_id": 56566,
-    "current_rank": 25,
+    "current_rank": 26,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
@@ -740,9 +769,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytpd3s/rilakkuma_episode_38_discussion/",
     "mal_id": 60153,
-    "current_rank": 26,
+    "current_rank": 27,
     "karma_change": -1,
-    "rank_change": 43,
+    "rank_change": 42,
     "season": "winter"
   }
 ]
