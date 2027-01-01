@@ -725,6 +725,30 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1565/161005l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1565/161005.jpg"
+    },
+    "title": "Wondering Mate",
+    "title_english": "",
+    "num_episodes": 0,
+    "score": null,
+    "streams": null,
+    "episode": "3",
+    "karma": 5,
+    "comments": 1,
+    "week_id": 1,
+    "studio": [
+      "Hurray!"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yxacyk/wondering_mate_episode_3_discussion/",
+    "mal_id": 65422,
+    "current_rank": 27,
+    "karma_change": -8,
+    "rank_change": 35,
+    "season": "winter"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1135/159762l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1135/159762.jpg"
     },
@@ -747,9 +771,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ywhgs8/battle_spirits_re_zekkai_no_ku_episode_12/",
     "mal_id": 63818,
-    "current_rank": 27,
+    "current_rank": 28,
     "karma_change": -2,
-    "rank_change": 40,
+    "rank_change": 39,
     "season": "winter"
   },
   {
@@ -776,9 +800,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytnvww/ghost_meets_gal_episode_14_discussion_final/",
     "mal_id": 64718,
-    "current_rank": 28,
+    "current_rank": 29,
     "karma_change": 1,
-    "rank_change": 40,
+    "rank_change": 39,
     "season": "winter"
   },
   {
@@ -805,7 +829,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt4x7a/beyblade_x_episode_145_discussion/",
     "mal_id": 56566,
-    "current_rank": 29,
+    "current_rank": 30,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
@@ -842,9 +866,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytpd3s/rilakkuma_episode_38_discussion/",
     "mal_id": 60153,
-    "current_rank": 30,
+    "current_rank": 31,
     "karma_change": -1,
-    "rank_change": 39,
+    "rank_change": 38,
     "season": "winter"
   }
 ]
