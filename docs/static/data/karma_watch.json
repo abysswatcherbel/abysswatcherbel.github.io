@@ -1577004,7 +1577004,7 @@
         "title_english": "The Detective Is Already Dead Season 2",
         "episode": "13",
         "created_at": "2026-12-30 20:00:03",
-        "updated_at": "2027-01-01 16:00:03",
+        "updated_at": "2027-01-01 17:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577185,6 +1577185,10 @@
             {
                 "hour": 45.0,
                 "karma": 53
+            },
+            {
+                "hour": 46.0,
+                "karma": 53
             }
         ],
         "images": {
@@ -1577202,7 +1577206,7 @@
         "title_english": "",
         "episode": "1",
         "created_at": "2026-12-31 15:00:03",
-        "updated_at": "2027-01-01 16:00:03",
+        "updated_at": "2027-01-01 17:00:03",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1577307,6 +1577311,10 @@
             {
                 "hour": 25.0,
                 "karma": 587
+            },
+            {
+                "hour": 26.0,
+                "karma": 596
             }
         ],
         "images": {
@@ -1577324,7 +1577332,7 @@
         "title_english": "",
         "episode": "2",
         "created_at": "2026-12-31 16:00:02",
-        "updated_at": "2027-01-01 16:00:03",
+        "updated_at": "2027-01-01 17:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577425,6 +1577433,10 @@
             {
                 "hour": 25.0,
                 "karma": 424
+            },
+            {
+                "hour": 26.0,
+                "karma": 427
             }
         ],
         "images": {
@@ -1577442,7 +1577454,7 @@
         "title_english": "The Fledgling Demon Lord's Starter Shop",
         "episode": "1",
         "created_at": "2026-12-31 16:00:02",
-        "updated_at": "2027-01-01 16:00:03",
+        "updated_at": "2027-01-01 17:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577543,6 +1577555,10 @@
             {
                 "hour": 25.0,
                 "karma": 219
+            },
+            {
+                "hour": 26.0,
+                "karma": 228
             }
         ],
         "images": {
@@ -1577560,7 +1577576,7 @@
         "title_english": "Devils' Crest",
         "episode": "10",
         "created_at": "2027-01-01 14:00:03",
-        "updated_at": "2027-01-01 16:00:03",
+        "updated_at": "2027-01-01 17:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577573,6 +1577589,10 @@
             {
                 "hour": 3.0,
                 "karma": 12
+            },
+            {
+                "hour": 4.0,
+                "karma": 14
             }
         ],
         "images": {
@@ -1577590,11 +1577610,15 @@
         "title_english": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
         "episode": "1",
         "created_at": "2027-01-01 16:00:03",
-        "updated_at": "2027-01-01 16:00:03",
+        "updated_at": "2027-01-01 17:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
                 "karma": 31
+            },
+            {
+                "hour": 2.0,
+                "karma": 52
             }
         ],
         "images": {
