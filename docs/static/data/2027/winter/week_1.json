@@ -506,6 +506,35 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1414/160406l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1414/160406.jpg"
+    },
+    "title": "Tantei wa Mou, Shindeiru. Season 2",
+    "title_english": "The Detective Is Already Dead Season 2",
+    "num_episodes": 0,
+    "score": 6.75,
+    "streams": {
+      "name": "crunchyroll",
+      "service": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/the-detective-is-already-dead",
+      "logo": null
+    },
+    "episode": "13",
+    "karma": 58,
+    "comments": 23,
+    "week_id": 1,
+    "studio": [
+      "ENGI"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yxikrb/the_detective_is_already_dead_season_2_tantei_wa/",
+    "mal_id": 52480,
+    "current_rank": 19,
+    "karma_change": 28,
+    "rank_change": 36,
+    "season": "winter"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1903/159928l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1903/159928.jpg"
     },
@@ -529,9 +558,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yuw4qj/hotel_inhumans_season_2_episode_13_discussion/",
     "mal_id": 62590,
-    "current_rank": 19,
+    "current_rank": 20,
     "karma_change": 25,
-    "rank_change": 35,
+    "rank_change": 34,
     "season": "winter"
   },
   {
@@ -558,9 +587,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytwpxn/the_vermilion_mask_shuiro_no_kamen_episode_12/",
     "mal_id": 61999,
-    "current_rank": 20,
+    "current_rank": 21,
     "karma_change": 11,
-    "rank_change": 33,
+    "rank_change": 32,
     "season": "winter"
   },
   {
@@ -582,9 +611,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt9hj4/devils_crest_demons_crest_episode_9_discussion/",
     "mal_id": 63045,
-    "current_rank": 21,
+    "current_rank": 22,
     "karma_change": -15,
-    "rank_change": 26,
+    "rank_change": 25,
     "season": "winter"
   },
   {
@@ -611,9 +640,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yug2as/star_detective_precure_meitantei_precure_episode/",
     "mal_id": 63042,
-    "current_rank": 22,
+    "current_rank": 23,
     "karma_change": 13,
-    "rank_change": 38,
+    "rank_change": 37,
     "season": "winter"
   },
   {
@@ -640,9 +669,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yuqx4i/umayuru_full_gate_episode_13_discussion/",
     "mal_id": 64867,
-    "current_rank": 23,
+    "current_rank": 24,
     "karma_change": -1,
-    "rank_change": 34,
+    "rank_change": 33,
     "season": "winter"
   },
   {
@@ -665,9 +694,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yx4o21/disney_twistedwonderland_the_animation_season_2/",
     "mal_id": 60348,
-    "current_rank": 24,
+    "current_rank": 25,
     "karma_change": -8,
-    "rank_change": 32,
+    "rank_change": 31,
     "season": "winter"
   },
   {
@@ -694,9 +723,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yu5bd6/horror_collector_kyoufu_collector_episode_12/",
     "mal_id": 63053,
-    "current_rank": 25,
+    "current_rank": 26,
     "karma_change": -2,
-    "rank_change": 36,
+    "rank_change": 35,
     "season": "winter"
   },
   {
@@ -723,9 +752,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yxec8y/little_sharks_day_out_season_2_odekake_kozame/",
     "mal_id": 63125,
-    "current_rank": 26,
+    "current_rank": 27,
     "karma_change": 1,
-    "rank_change": 37,
+    "rank_change": 36,
     "season": "winter"
   },
   {
@@ -747,7 +776,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ywn6bs/welsh_shedar_aoki_denshou_welsh_shedar_episode_9/",
     "mal_id": 65009,
-    "current_rank": 27,
+    "current_rank": 28,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
@@ -771,7 +800,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ywn4ic/welsh_shedar_aoki_denshou_welsh_shedar_episode_8/",
     "mal_id": 65009,
-    "current_rank": 28,
+    "current_rank": 29,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
@@ -795,9 +824,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yxacyk/wondering_mate_episode_3_discussion/",
     "mal_id": 65422,
-    "current_rank": 29,
+    "current_rank": 30,
     "karma_change": -8,
-    "rank_change": 33,
+    "rank_change": 32,
     "season": "winter"
   },
   {
@@ -824,9 +853,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ywhgs8/battle_spirits_re_zekkai_no_ku_episode_12/",
     "mal_id": 63818,
-    "current_rank": 30,
+    "current_rank": 31,
     "karma_change": -2,
-    "rank_change": 37,
+    "rank_change": 36,
     "season": "winter"
   },
   {
@@ -853,9 +882,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytnvww/ghost_meets_gal_episode_14_discussion_final/",
     "mal_id": 64718,
-    "current_rank": 31,
+    "current_rank": 32,
     "karma_change": 1,
-    "rank_change": 37,
+    "rank_change": 36,
     "season": "winter"
   },
   {
@@ -882,7 +911,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt4x7a/beyblade_x_episode_145_discussion/",
     "mal_id": 56566,
-    "current_rank": 32,
+    "current_rank": 33,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
@@ -919,9 +948,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytpd3s/rilakkuma_episode_38_discussion/",
     "mal_id": 60153,
-    "current_rank": 33,
+    "current_rank": 34,
     "karma_change": -1,
-    "rank_change": 36,
+    "rank_change": 35,
     "season": "winter"
   }
 ]

@@ -1577214,7 +1577214,7 @@
         "title_english": "",
         "episode": "1",
         "created_at": "2026-12-31 15:00:03",
-        "updated_at": "2027-01-01 20:00:03",
+        "updated_at": "2027-01-01 21:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1577335,6 +1577335,10 @@
             {
                 "hour": 29.0,
                 "karma": 605
+            },
+            {
+                "hour": 30.0,
+                "karma": 609
             }
         ],
         "images": {
@@ -1577352,7 +1577356,7 @@
         "title_english": "",
         "episode": "2",
         "created_at": "2026-12-31 16:00:02",
-        "updated_at": "2027-01-01 20:00:03",
+        "updated_at": "2027-01-01 21:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577469,6 +1577473,10 @@
             {
                 "hour": 29.0,
                 "karma": 435
+            },
+            {
+                "hour": 30.0,
+                "karma": 438
             }
         ],
         "images": {
@@ -1577486,7 +1577494,7 @@
         "title_english": "The Fledgling Demon Lord's Starter Shop",
         "episode": "1",
         "created_at": "2026-12-31 16:00:02",
-        "updated_at": "2027-01-01 20:00:03",
+        "updated_at": "2027-01-01 21:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577603,6 +1577611,10 @@
             {
                 "hour": 29.0,
                 "karma": 242
+            },
+            {
+                "hour": 30.0,
+                "karma": 241
             }
         ],
         "images": {
@@ -1577620,7 +1577632,7 @@
         "title_english": "Devils' Crest",
         "episode": "10",
         "created_at": "2027-01-01 14:00:03",
-        "updated_at": "2027-01-01 20:00:03",
+        "updated_at": "2027-01-01 21:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577649,6 +1577661,10 @@
             {
                 "hour": 7.0,
                 "karma": 24
+            },
+            {
+                "hour": 8.0,
+                "karma": 25
             }
         ],
         "images": {
@@ -1577666,7 +1577682,7 @@
         "title_english": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
         "episode": "1",
         "created_at": "2027-01-01 16:00:03",
-        "updated_at": "2027-01-01 20:00:03",
+        "updated_at": "2027-01-01 21:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577687,6 +1577703,10 @@
             {
                 "hour": 5.0,
                 "karma": 103
+            },
+            {
+                "hour": 6.0,
+                "karma": 109
             }
         ],
         "images": {
@@ -1577704,16 +1577724,42 @@
         "title_english": "Welsh & Shedar",
         "episode": "10",
         "created_at": "2027-01-01 20:00:03",
-        "updated_at": "2027-01-01 20:00:03",
+        "updated_at": "2027-01-01 21:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
                 "karma": 1
+            },
+            {
+                "hour": 2.0,
+                "karma": 2
             }
         ],
         "images": {
             "large": "https://cdn.myanimelist.net/images/anime/1360/160091l.jpg",
             "medium": "https://cdn.myanimelist.net/images/anime/1360/160091.jpg"
+        }
+    },
+    {
+        "mal_id": 57990,
+        "reddit_id": "1yz271f",
+        "week_id": 2,
+        "season": "winter",
+        "year": 2027,
+        "title": "In a World Filled with Zombies I'm the Only One Who Doesn't Get Attacked",
+        "title_english": "In a World Filled with Zombies I'm the Only One Who Doesn't Get Attacked",
+        "episode": "1",
+        "created_at": "2027-01-01 21:00:02",
+        "updated_at": "2027-01-01 21:00:02",
+        "hourly_karma": [
+            {
+                "hour": 2.0,
+                "karma": 60
+            }
+        ],
+        "images": {
+            "large": "https://cdn.myanimelist.net/images/anime/1648/160477l.jpg",
+            "medium": "https://cdn.myanimelist.net/images/anime/1648/160477.jpg"
         }
     }
 ]
