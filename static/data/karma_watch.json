@@ -1576168,7 +1576168,7 @@
         "title_english": "",
         "episode": "2",
         "created_at": "2026-12-30 09:00:03",
-        "updated_at": "2027-01-01 01:00:02",
+        "updated_at": "2027-01-01 02:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1576333,6 +1576333,10 @@
             {
                 "hour": 41.0,
                 "karma": 21
+            },
+            {
+                "hour": 42.0,
+                "karma": 19
             }
         ],
         "images": {
@@ -1576350,7 +1576354,7 @@
         "title_english": "",
         "episode": "3",
         "created_at": "2026-12-30 14:00:03",
-        "updated_at": "2027-01-01 01:00:02",
+        "updated_at": "2027-01-01 02:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1576495,6 +1576499,10 @@
             {
                 "hour": 35.0,
                 "karma": 6
+            },
+            {
+                "hour": 36.0,
+                "karma": 5
             }
         ],
         "images": {
@@ -1576512,7 +1576520,7 @@
         "title_english": "",
         "episode": "98",
         "created_at": "2026-12-30 17:00:02",
-        "updated_at": "2027-01-01 01:00:02",
+        "updated_at": "2027-01-01 02:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1576645,6 +1576653,10 @@
             {
                 "hour": 33.0,
                 "karma": 9
+            },
+            {
+                "hour": 34.0,
+                "karma": 10
             }
         ],
         "images": {
@@ -1576662,7 +1576674,7 @@
         "title_english": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
         "episode": "1",
         "created_at": "2026-12-30 18:00:02",
-        "updated_at": "2027-01-01 01:00:02",
+        "updated_at": "2027-01-01 02:00:02",
         "hourly_karma": [
             {
                 "hour": 2.0,
@@ -1576791,6 +1576803,10 @@
             {
                 "hour": 33.0,
                 "karma": 293
+            },
+            {
+                "hour": 34.0,
+                "karma": 295
             }
         ],
         "images": {
@@ -1576808,7 +1576824,7 @@
         "title_english": "The Detective Is Already Dead Season 2",
         "episode": "13",
         "created_at": "2026-12-30 20:00:03",
-        "updated_at": "2027-01-01 01:00:02",
+        "updated_at": "2027-01-01 02:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1576929,6 +1576945,10 @@
             {
                 "hour": 30.0,
                 "karma": 51
+            },
+            {
+                "hour": 31.0,
+                "karma": 54
             }
         ],
         "images": {
@@ -1576946,7 +1576966,7 @@
         "title_english": "",
         "episode": "1",
         "created_at": "2026-12-31 15:00:03",
-        "updated_at": "2027-01-01 01:00:02",
+        "updated_at": "2027-01-01 02:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1576991,6 +1577011,10 @@
             {
                 "hour": 10.0,
                 "karma": 449
+            },
+            {
+                "hour": 11.0,
+                "karma": 472
             }
         ],
         "images": {
@@ -1577008,7 +1577032,7 @@
         "title_english": "",
         "episode": "2",
         "created_at": "2026-12-31 16:00:02",
-        "updated_at": "2027-01-01 01:00:02",
+        "updated_at": "2027-01-01 02:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577049,6 +1577073,10 @@
             {
                 "hour": 10.0,
                 "karma": 316
+            },
+            {
+                "hour": 11.0,
+                "karma": 326
             }
         ],
         "images": {
@@ -1577066,7 +1577094,7 @@
         "title_english": "The Fledgling Demon Lord's Starter Shop",
         "episode": "1",
         "created_at": "2026-12-31 16:00:02",
-        "updated_at": "2027-01-01 01:00:02",
+        "updated_at": "2027-01-01 02:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577107,6 +1577135,10 @@
             {
                 "hour": 10.0,
                 "karma": 153
+            },
+            {
+                "hour": 11.0,
+                "karma": 161
             }
         ],
         "images": {
