@@ -1576588,7 +1576588,7 @@
         "title_english": "",
         "episode": "98",
         "created_at": "2026-12-30 17:00:02",
-        "updated_at": "2027-01-01 15:00:02",
+        "updated_at": "2027-01-01 16:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1576777,6 +1576777,10 @@
             {
                 "hour": 47.0,
                 "karma": 10
+            },
+            {
+                "hour": 48.0,
+                "karma": 13
             }
         ],
         "images": {
@@ -1576794,7 +1576798,7 @@
         "title_english": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
         "episode": "1",
         "created_at": "2026-12-30 18:00:02",
-        "updated_at": "2027-01-01 15:00:02",
+        "updated_at": "2027-01-01 16:00:03",
         "hourly_karma": [
             {
                 "hour": 2.0,
@@ -1576979,6 +1576983,10 @@
             {
                 "hour": 47.0,
                 "karma": 316
+            },
+            {
+                "hour": 48.0,
+                "karma": 313
             }
         ],
         "images": {
@@ -1576996,7 +1577004,7 @@
         "title_english": "The Detective Is Already Dead Season 2",
         "episode": "13",
         "created_at": "2026-12-30 20:00:03",
-        "updated_at": "2027-01-01 15:00:02",
+        "updated_at": "2027-01-01 16:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577173,6 +1577181,10 @@
             {
                 "hour": 44.0,
                 "karma": 54
+            },
+            {
+                "hour": 45.0,
+                "karma": 53
             }
         ],
         "images": {
@@ -1577190,7 +1577202,7 @@
         "title_english": "",
         "episode": "1",
         "created_at": "2026-12-31 15:00:03",
-        "updated_at": "2027-01-01 15:00:02",
+        "updated_at": "2027-01-01 16:00:03",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1577291,6 +1577303,10 @@
             {
                 "hour": 24.0,
                 "karma": 583
+            },
+            {
+                "hour": 25.0,
+                "karma": 587
             }
         ],
         "images": {
@@ -1577308,7 +1577324,7 @@
         "title_english": "",
         "episode": "2",
         "created_at": "2026-12-31 16:00:02",
-        "updated_at": "2027-01-01 15:00:02",
+        "updated_at": "2027-01-01 16:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577405,6 +1577421,10 @@
             {
                 "hour": 24.0,
                 "karma": 423
+            },
+            {
+                "hour": 25.0,
+                "karma": 424
             }
         ],
         "images": {
@@ -1577422,7 +1577442,7 @@
         "title_english": "The Fledgling Demon Lord's Starter Shop",
         "episode": "1",
         "created_at": "2026-12-31 16:00:02",
-        "updated_at": "2027-01-01 15:00:02",
+        "updated_at": "2027-01-01 16:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577519,6 +1577539,10 @@
             {
                 "hour": 24.0,
                 "karma": 222
+            },
+            {
+                "hour": 25.0,
+                "karma": 219
             }
         ],
         "images": {
@@ -1577536,7 +1577560,7 @@
         "title_english": "Devils' Crest",
         "episode": "10",
         "created_at": "2027-01-01 14:00:03",
-        "updated_at": "2027-01-01 15:00:02",
+        "updated_at": "2027-01-01 16:00:03",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577545,11 +1577569,37 @@
             {
                 "hour": 2.0,
                 "karma": 13
+            },
+            {
+                "hour": 3.0,
+                "karma": 12
             }
         ],
         "images": {
             "large": "https://cdn.myanimelist.net/images/anime/1551/158889l.jpg",
             "medium": "https://cdn.myanimelist.net/images/anime/1551/158889.jpg"
+        }
+    },
+    {
+        "mal_id": 63476,
+        "reddit_id": "1yyvoq4",
+        "week_id": 2,
+        "season": "winter",
+        "year": 2027,
+        "title": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+        "title_english": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+        "episode": "1",
+        "created_at": "2027-01-01 16:00:03",
+        "updated_at": "2027-01-01 16:00:03",
+        "hourly_karma": [
+            {
+                "hour": 1.0,
+                "karma": 31
+            }
+        ],
+        "images": {
+            "large": "https://cdn.myanimelist.net/images/anime/1862/161394l.jpg",
+            "medium": "https://cdn.myanimelist.net/images/anime/1862/161394.jpg"
         }
     }
 ]
