@@ -623,6 +623,31 @@
   },
   {
     "images": {
+      "large": "https://cdn.myanimelist.net/images/anime/1700/160746l.jpg",
+      "medium": "https://cdn.myanimelist.net/images/anime/1700/160746.jpg"
+    },
+    "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+    "title_english": "",
+    "num_episodes": 8,
+    "score": null,
+    "streams": null,
+    "episode": "2",
+    "karma": 20,
+    "comments": 5,
+    "week_id": 1,
+    "studio": [
+      "Yumeta Company",
+      "Graphinica"
+    ],
+    "url": "https://www.reddit.com/r/anime/comments/1yx4o21/disney_twistedwonderland_the_animation_season_2/",
+    "mal_id": 60348,
+    "current_rank": 23,
+    "karma_change": -8,
+    "rank_change": 33,
+    "season": "winter"
+  },
+  {
+    "images": {
       "large": "https://cdn.myanimelist.net/images/anime/1751/160122l.jpg",
       "medium": "https://cdn.myanimelist.net/images/anime/1751/160122.jpg"
     },
@@ -645,9 +670,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yu5bd6/horror_collector_kyoufu_collector_episode_12/",
     "mal_id": 63053,
-    "current_rank": 23,
+    "current_rank": 24,
     "karma_change": -2,
-    "rank_change": 38,
+    "rank_change": 37,
     "season": "winter"
   },
   {
@@ -669,7 +694,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ywn6bs/welsh_shedar_aoki_denshou_welsh_shedar_episode_9/",
     "mal_id": 65009,
-    "current_rank": 24,
+    "current_rank": 25,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
@@ -693,7 +718,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ywn4ic/welsh_shedar_aoki_denshou_welsh_shedar_episode_8/",
     "mal_id": 65009,
-    "current_rank": 25,
+    "current_rank": 26,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
@@ -722,9 +747,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ywhgs8/battle_spirits_re_zekkai_no_ku_episode_12/",
     "mal_id": 63818,
-    "current_rank": 26,
+    "current_rank": 27,
     "karma_change": -2,
-    "rank_change": 41,
+    "rank_change": 40,
     "season": "winter"
   },
   {
@@ -751,9 +776,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytnvww/ghost_meets_gal_episode_14_discussion_final/",
     "mal_id": 64718,
-    "current_rank": 27,
+    "current_rank": 28,
     "karma_change": 1,
-    "rank_change": 41,
+    "rank_change": 40,
     "season": "winter"
   },
   {
@@ -780,7 +805,7 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1yt4x7a/beyblade_x_episode_145_discussion/",
     "mal_id": 56566,
-    "current_rank": 28,
+    "current_rank": 29,
     "karma_change": 0,
     "rank_change": "returning",
     "season": "winter"
@@ -817,9 +842,9 @@
     ],
     "url": "https://www.reddit.com/r/anime/comments/1ytpd3s/rilakkuma_episode_38_discussion/",
     "mal_id": 60153,
-    "current_rank": 29,
+    "current_rank": 30,
     "karma_change": -1,
-    "rank_change": 40,
+    "rank_change": 39,
     "season": "winter"
   }
 ]
