@@ -1576588,7 +1576588,7 @@
         "title_english": "",
         "episode": "98",
         "created_at": "2026-12-30 17:00:02",
-        "updated_at": "2027-01-01 14:00:03",
+        "updated_at": "2027-01-01 15:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1576773,6 +1576773,10 @@
             {
                 "hour": 46.0,
                 "karma": 9
+            },
+            {
+                "hour": 47.0,
+                "karma": 10
             }
         ],
         "images": {
@@ -1576790,7 +1576794,7 @@
         "title_english": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
         "episode": "1",
         "created_at": "2026-12-30 18:00:02",
-        "updated_at": "2027-01-01 14:00:03",
+        "updated_at": "2027-01-01 15:00:02",
         "hourly_karma": [
             {
                 "hour": 2.0,
@@ -1576971,6 +1576975,10 @@
             {
                 "hour": 46.0,
                 "karma": 314
+            },
+            {
+                "hour": 47.0,
+                "karma": 316
             }
         ],
         "images": {
@@ -1576988,7 +1576996,7 @@
         "title_english": "The Detective Is Already Dead Season 2",
         "episode": "13",
         "created_at": "2026-12-30 20:00:03",
-        "updated_at": "2027-01-01 14:00:03",
+        "updated_at": "2027-01-01 15:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577161,6 +1577169,10 @@
             {
                 "hour": 43.0,
                 "karma": 58
+            },
+            {
+                "hour": 44.0,
+                "karma": 54
             }
         ],
         "images": {
@@ -1577178,7 +1577190,7 @@
         "title_english": "",
         "episode": "1",
         "created_at": "2026-12-31 15:00:03",
-        "updated_at": "2027-01-01 14:00:03",
+        "updated_at": "2027-01-01 15:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1577275,6 +1577287,10 @@
             {
                 "hour": 23.0,
                 "karma": 575
+            },
+            {
+                "hour": 24.0,
+                "karma": 583
             }
         ],
         "images": {
@@ -1577292,7 +1577308,7 @@
         "title_english": "",
         "episode": "2",
         "created_at": "2026-12-31 16:00:02",
-        "updated_at": "2027-01-01 14:00:03",
+        "updated_at": "2027-01-01 15:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577385,6 +1577401,10 @@
             {
                 "hour": 23.0,
                 "karma": 414
+            },
+            {
+                "hour": 24.0,
+                "karma": 423
             }
         ],
         "images": {
@@ -1577402,7 +1577422,7 @@
         "title_english": "The Fledgling Demon Lord's Starter Shop",
         "episode": "1",
         "created_at": "2026-12-31 16:00:02",
-        "updated_at": "2027-01-01 14:00:03",
+        "updated_at": "2027-01-01 15:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577495,6 +1577515,10 @@
             {
                 "hour": 23.0,
                 "karma": 216
+            },
+            {
+                "hour": 24.0,
+                "karma": 222
             }
         ],
         "images": {
@@ -1577512,11 +1577536,15 @@
         "title_english": "Devils' Crest",
         "episode": "10",
         "created_at": "2027-01-01 14:00:03",
-        "updated_at": "2027-01-01 14:00:03",
+        "updated_at": "2027-01-01 15:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
                 "karma": 8
+            },
+            {
+                "hour": 2.0,
+                "karma": 13
             }
         ],
         "images": {
