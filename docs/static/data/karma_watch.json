@@ -1577824,7 +1577824,7 @@
         "title_english": "Devils' Crest",
         "episode": "10",
         "created_at": "2027-01-01 14:00:03",
-        "updated_at": "2027-01-02 15:00:03",
+        "updated_at": "2027-01-02 16:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577925,6 +1577925,10 @@
             {
                 "hour": 26.0,
                 "karma": 39
+            },
+            {
+                "hour": 27.0,
+                "karma": 36
             }
         ],
         "images": {
@@ -1577942,7 +1577946,7 @@
         "title_english": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
         "episode": "1",
         "created_at": "2027-01-01 16:00:03",
-        "updated_at": "2027-01-02 15:00:03",
+        "updated_at": "2027-01-02 16:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1578035,6 +1578039,10 @@
             {
                 "hour": 24.0,
                 "karma": 182
+            },
+            {
+                "hour": 25.0,
+                "karma": 188
             }
         ],
         "images": {
@@ -1578052,7 +1578060,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "10",
         "created_at": "2027-01-01 20:00:03",
-        "updated_at": "2027-01-02 15:00:03",
+        "updated_at": "2027-01-02 16:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1578129,6 +1578137,10 @@
             {
                 "hour": 20.0,
                 "karma": 10
+            },
+            {
+                "hour": 21.0,
+                "karma": 11
             }
         ],
         "images": {
@@ -1578146,7 +1578158,7 @@
         "title_english": "In a World Filled with Zombies I'm the Only One Who Doesn't Get Attacked",
         "episode": "1",
         "created_at": "2027-01-01 21:00:02",
-        "updated_at": "2027-01-02 15:00:03",
+        "updated_at": "2027-01-02 16:00:02",
         "hourly_karma": [
             {
                 "hour": 2.0,
@@ -1578219,6 +1578231,10 @@
             {
                 "hour": 20.0,
                 "karma": 248
+            },
+            {
+                "hour": 21.0,
+                "karma": 247
             }
         ],
         "images": {
@@ -1578236,7 +1578252,7 @@
         "title_english": "",
         "episode": "11",
         "created_at": "2027-01-02 00:00:02",
-        "updated_at": "2027-01-02 15:00:03",
+        "updated_at": "2027-01-02 16:00:02",
         "hourly_karma": [
             {
                 "hour": 2.0,
@@ -1578297,6 +1578313,10 @@
             {
                 "hour": 17.0,
                 "karma": 1
+            },
+            {
+                "hour": 18.0,
+                "karma": 0
             }
         ],
         "images": {
@@ -1578314,11 +1578334,15 @@
         "title_english": "The Cat and the Dragon Season 2",
         "episode": "13",
         "created_at": "2027-01-02 15:00:03",
-        "updated_at": "2027-01-02 15:00:03",
+        "updated_at": "2027-01-02 16:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
                 "karma": 46
+            },
+            {
+                "hour": 2.0,
+                "karma": 70
             }
         ],
         "images": {
