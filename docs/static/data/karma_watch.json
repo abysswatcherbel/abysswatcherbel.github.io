@@ -1577214,7 +1577214,7 @@
         "title_english": "",
         "episode": "1",
         "created_at": "2026-12-31 15:00:03",
-        "updated_at": "2027-01-01 22:00:02",
+        "updated_at": "2027-01-01 23:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1577343,6 +1577343,10 @@
             {
                 "hour": 31.0,
                 "karma": 619
+            },
+            {
+                "hour": 32.0,
+                "karma": 621
             }
         ],
         "images": {
@@ -1577360,7 +1577364,7 @@
         "title_english": "",
         "episode": "2",
         "created_at": "2026-12-31 16:00:02",
-        "updated_at": "2027-01-01 22:00:02",
+        "updated_at": "2027-01-01 23:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577485,6 +1577489,10 @@
             {
                 "hour": 31.0,
                 "karma": 442
+            },
+            {
+                "hour": 32.0,
+                "karma": 442
             }
         ],
         "images": {
@@ -1577502,7 +1577510,7 @@
         "title_english": "The Fledgling Demon Lord's Starter Shop",
         "episode": "1",
         "created_at": "2026-12-31 16:00:02",
-        "updated_at": "2027-01-01 22:00:02",
+        "updated_at": "2027-01-01 23:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577627,6 +1577635,10 @@
             {
                 "hour": 31.0,
                 "karma": 243
+            },
+            {
+                "hour": 32.0,
+                "karma": 246
             }
         ],
         "images": {
@@ -1577644,7 +1577656,7 @@
         "title_english": "Devils' Crest",
         "episode": "10",
         "created_at": "2027-01-01 14:00:03",
-        "updated_at": "2027-01-01 22:00:02",
+        "updated_at": "2027-01-01 23:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577681,6 +1577693,10 @@
             {
                 "hour": 9.0,
                 "karma": 27
+            },
+            {
+                "hour": 10.0,
+                "karma": 29
             }
         ],
         "images": {
@@ -1577698,7 +1577714,7 @@
         "title_english": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
         "episode": "1",
         "created_at": "2027-01-01 16:00:03",
-        "updated_at": "2027-01-01 22:00:02",
+        "updated_at": "2027-01-01 23:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577727,6 +1577743,10 @@
             {
                 "hour": 7.0,
                 "karma": 115
+            },
+            {
+                "hour": 8.0,
+                "karma": 120
             }
         ],
         "images": {
@@ -1577744,7 +1577764,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "10",
         "created_at": "2027-01-01 20:00:03",
-        "updated_at": "2027-01-01 22:00:02",
+        "updated_at": "2027-01-01 23:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577757,6 +1577777,10 @@
             {
                 "hour": 3.0,
                 "karma": 2
+            },
+            {
+                "hour": 4.0,
+                "karma": 4
             }
         ],
         "images": {
@@ -1577774,7 +1577798,7 @@
         "title_english": "In a World Filled with Zombies I'm the Only One Who Doesn't Get Attacked",
         "episode": "1",
         "created_at": "2027-01-01 21:00:02",
-        "updated_at": "2027-01-01 22:00:02",
+        "updated_at": "2027-01-01 23:00:02",
         "hourly_karma": [
             {
                 "hour": 2.0,
@@ -1577783,6 +1577807,10 @@
             {
                 "hour": 3.0,
                 "karma": 83
+            },
+            {
+                "hour": 4.0,
+                "karma": 96
             }
         ],
         "images": {
