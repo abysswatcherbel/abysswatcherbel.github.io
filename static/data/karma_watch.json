@@ -1577214,7 +1577214,7 @@
         "title_english": "",
         "episode": "1",
         "created_at": "2026-12-31 15:00:03",
-        "updated_at": "2027-01-02 07:00:02",
+        "updated_at": "2027-01-02 08:00:02",
         "hourly_karma": [
             {
                 "hour": 0.0,
@@ -1577379,6 +1577379,10 @@
             {
                 "hour": 40.0,
                 "karma": 631
+            },
+            {
+                "hour": 41.0,
+                "karma": 638
             }
         ],
         "images": {
@@ -1577396,7 +1577400,7 @@
         "title_english": "",
         "episode": "2",
         "created_at": "2026-12-31 16:00:02",
-        "updated_at": "2027-01-02 07:00:02",
+        "updated_at": "2027-01-02 08:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577557,6 +1577561,10 @@
             {
                 "hour": 40.0,
                 "karma": 461
+            },
+            {
+                "hour": 41.0,
+                "karma": 465
             }
         ],
         "images": {
@@ -1577574,7 +1577582,7 @@
         "title_english": "The Fledgling Demon Lord's Starter Shop",
         "episode": "1",
         "created_at": "2026-12-31 16:00:02",
-        "updated_at": "2027-01-02 07:00:02",
+        "updated_at": "2027-01-02 08:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577735,6 +1577743,10 @@
             {
                 "hour": 40.0,
                 "karma": 260
+            },
+            {
+                "hour": 41.0,
+                "karma": 259
             }
         ],
         "images": {
@@ -1577752,7 +1577764,7 @@
         "title_english": "Devils' Crest",
         "episode": "10",
         "created_at": "2027-01-01 14:00:03",
-        "updated_at": "2027-01-02 07:00:02",
+        "updated_at": "2027-01-02 08:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577825,6 +1577837,10 @@
             {
                 "hour": 18.0,
                 "karma": 33
+            },
+            {
+                "hour": 19.0,
+                "karma": 34
             }
         ],
         "images": {
@@ -1577842,7 +1577858,7 @@
         "title_english": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
         "episode": "1",
         "created_at": "2027-01-01 16:00:03",
-        "updated_at": "2027-01-02 07:00:02",
+        "updated_at": "2027-01-02 08:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577907,6 +1577923,10 @@
             {
                 "hour": 16.0,
                 "karma": 166
+            },
+            {
+                "hour": 17.0,
+                "karma": 170
             }
         ],
         "images": {
@@ -1577924,7 +1577944,7 @@
         "title_english": "Welsh & Shedar",
         "episode": "10",
         "created_at": "2027-01-01 20:00:03",
-        "updated_at": "2027-01-02 07:00:02",
+        "updated_at": "2027-01-02 08:00:02",
         "hourly_karma": [
             {
                 "hour": 1.0,
@@ -1577973,6 +1577993,10 @@
             {
                 "hour": 12.0,
                 "karma": 6
+            },
+            {
+                "hour": 13.0,
+                "karma": 6
             }
         ],
         "images": {
@@ -1577990,7 +1578014,7 @@
         "title_english": "In a World Filled with Zombies I'm the Only One Who Doesn't Get Attacked",
         "episode": "1",
         "created_at": "2027-01-01 21:00:02",
-        "updated_at": "2027-01-02 07:00:02",
+        "updated_at": "2027-01-02 08:00:02",
         "hourly_karma": [
             {
                 "hour": 2.0,
@@ -1578035,6 +1578059,10 @@
             {
                 "hour": 12.0,
                 "karma": 192
+            },
+            {
+                "hour": 13.0,
+                "karma": 206
             }
         ],
         "images": {
@@ -1578052,7 +1578080,7 @@
         "title_english": "",
         "episode": "11",
         "created_at": "2027-01-02 00:00:02",
-        "updated_at": "2027-01-02 07:00:02",
+        "updated_at": "2027-01-02 08:00:02",
         "hourly_karma": [
             {
                 "hour": 2.0,
@@ -1578085,6 +1578113,10 @@
             {
                 "hour": 9.0,
                 "karma": 0
+            },
+            {
+                "hour": 10.0,
+                "karma": 1
             }
         ],
         "images": {
